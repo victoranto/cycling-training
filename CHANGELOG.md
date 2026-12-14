@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.13 - 2026-12-14
+
+- Directory policy fixes, sixth pass: the plugin README no longer has install steps or web addresses; install and privacy details stay in the repository's top-level README.
+
 ## 0.1.12 - 2026-12-14
 
 - Directory policy fixes, fifth pass: the profile template no longer uses equals signs, plus signs, slashes or command names in backticks.
