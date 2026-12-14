@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.12 - 2026-12-14
+
+- Directory policy fixes, fifth pass: the profile template no longer uses equals signs, plus signs, slashes or command names in backticks.
+
 ## 0.1.11 - 2026-12-14
 
 - Directory policy fixes, fourth pass: the profile template uses plain words instead of the ellipsis character, and the research references list DOI numbers as plain text.
