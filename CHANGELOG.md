@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9 - 2026-12-14
+
+- Directory policy fixes, second pass: the shared method files no longer name each other by file name, and the profile template is plain text instead of a code block.
+
 ## 0.1.8 - 2026-12-14
 
 - Directory policy fixes: removed install command blocks from the READMEs, simplified the profile template (no pipe-separated options or arrows) and reworded text the automatic check read as commands.
