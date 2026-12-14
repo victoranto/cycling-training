@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.15 - 2026-12-14
+
+- Author details are back to what the live listing has, so the name, display name and author match it.
+
 ## 0.1.14 - 2026-12-14
 
 - Added a contact email to the plugin author details.
