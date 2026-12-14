@@ -5,7 +5,7 @@ Nothing about the athlete is assumed. Everything personal lives in their profile
 ## Where the profile lives
 
 Look for it in this order:
-1. The Claude Project's instructions (a block starting with `## Cycling Training profile`).
+1. The Claude Project's instructions (a block titled "Cycling Training profile").
 2. Claude's memory (the project's memory if the chat is inside a Project).
 3. The current conversation.
 
@@ -36,7 +36,7 @@ Updated: year-month-day
 - FTP: … W (method: 20-minute test, ramp, app estimate or unknown · date: … · status: tested or provisional) · W/kg: …
 - Next FTP test: … (if planned)
 - Max HR / threshold HR: … (or unknown)
-- Zones: Coggan default or own zones in Intervals/Strava
+- Zones: Coggan default or own zones from Intervals or Strava
 
 **Yearly distance goal** (optional)
 - … km (or mi) in year · counts: road, gravel, indoor (as the athlete chose) · or "none"
@@ -62,7 +62,7 @@ One line per race: priority, name, date, distance, elevation, surface, format or
 Registered and closed with `/time-off`.
 
 **Connected sources**
-- Strava: yes/no · Stas (Intervals.icu): yes/no · Garmin: via Strava/Intervals sync
+- Strava: yes or no · Stas (Intervals.icu): yes or no · Garmin: through Strava or Intervals sync
 
 A wrist HR sensor is less reliable on the bike: when the profile says wrist, lean more on RPE and power.
 

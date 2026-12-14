@@ -12,7 +12,7 @@ Stas is an endurance-coaching connector backed by the athlete's Intervals.icu ac
 
 - **Read:** athlete summary (FTP, weight, fitness/fatigue), training history, single-workout detail, wellness (sleep, resting HR, HRV, subjective scores) and the planned calendar.
 - **Write:** planned workouts go to the Intervals.icu calendar through Stas (`create_plan_event`). From Intervals.icu they can sync to the athlete's head unit (Garmin, Wahoo) and to apps such as MyWhoosh or Zwift, depending on how the athlete has linked their accounts.
-- **Always preview first.** Use `dry_run: true`, show the athlete what will be written, and only write with `dry_run: false` after they say yes. Structured interval sessions need a proper workout structure, not prose only. After writing, read the calendar back to check it matches.
+- **Always preview first.** Use the preview option (dry run on), show the athlete what will be written, and only write with it off after they say yes. Structured interval sessions need a proper workout structure, not prose only. After writing, read the calendar back to check it matches.
 - **Watts in planned workouts.** A workout written in % FTP uses the FTP stored in Intervals.icu and the trainer app. If that FTP differs from the profile's current FTP (for example right after a test), write absolute watts, or have the platform FTP updated first (by the athlete, or through the connector if it allows, after they confirm).
 - **Respect manual changes.** If a planned event was last changed by the athlete or in Intervals.icu, do not overwrite it silently; ask first.
 - Follow the connector's own tool descriptions for field formats; they take priority over anything here.

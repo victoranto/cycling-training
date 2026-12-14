@@ -45,6 +45,6 @@ If the athlete gave no context and there is no recovery data, ask one short ques
 **If a change is warranted:**
 - What was planned, what you propose instead, and why in one or two sentences tied to the specific signals.
 - Where the planned key session moves to, if it should be kept this week.
-- Ask before writing the change to the calendar (preview first, as in `data-sources.md`). If the athlete prefers to do the original session, respect it and give them the safety cues.
+- Ask before writing the change to the calendar (preview first, as in the data sources notes). If the athlete prefers to do the original session, respect it and give them the safety cues.
 
 Keep it to one screen. This is read before getting on the bike.

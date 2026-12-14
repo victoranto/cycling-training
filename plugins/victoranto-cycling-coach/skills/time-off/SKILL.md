@@ -35,14 +35,14 @@ The reason is optional. Never ask for medical details, never name or assess a di
 ### Injury or illness
 
 - Medical limits come from the athlete's professional, not from the coach. Plan strictly inside the restrictions they report, and do not plan anything for the affected area or activity.
-- If the athlete describes pain, symptoms that are new or getting worse, chest symptoms, fainting or anything that sounds acute, stop the training discussion and recommend a professional first (the "not a doctor" rule in `coaching-principles.md`). Register the status only after that, or as "reason not specified".
+- If the athlete describes pain, symptoms that are new or getting worse, chest symptoms, fainting or anything that sounds acute, stop the training discussion and recommend a professional first (the "not a doctor" rule in the coaching principles notes). Register the status only after that, or as "reason not specified".
 - If they have not seen anyone and the problem persists, suggest it once, without insisting.
 - Illness: no intensity until they feel normal again. The return is gradual, as below.
 - An open-ended period is normal for an injury. Ask for a date to check in, not an end date to commit to.
 
 ## Save
 
-1. Show the status line as it will be written, in the profile format (`Current status` in `athlete-profile.md`).
+1. Show the status line as it will be written, in the profile format (the Current status section of the athlete profile notes).
 2. Save it to memory if available, and give the updated profile block to paste into the Project instructions, as the other commands do. If the profile exists in more than one place and the copies disagree, ask which is right and update every copy.
 3. Check what the break touches and say it in a few lines, only what applies:
    - planned workouts in the calendar that fall inside the period (offer to remove them, preview first, never silently);

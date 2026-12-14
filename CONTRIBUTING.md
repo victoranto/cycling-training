@@ -20,7 +20,7 @@ Thanks for helping make Cycling Training a better coach.
 
 ## Testing
 
-In Claude Code: `claude plugin validate ./plugins/victoranto-cycling-coach`, then `claude --plugin-dir ./plugins/victoranto-cycling-coach`.
-On claude.ai: run `scripts/build-zip.sh` and upload the zip in Customize > Plugins > Add > Upload plugin.
+In Claude Code: validate the plugin folder with the plugin validator, then load it from the local folder.
+On claude.ai: run the zip build script and upload the zip in Customize > Plugins > Add > Upload plugin.
 
 By contributing you agree your contribution is licensed under CC BY 4.0.

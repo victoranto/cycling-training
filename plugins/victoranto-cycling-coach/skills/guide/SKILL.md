@@ -19,7 +19,7 @@ Load it if it exists (memory or Project), without asking questions. Use its lang
 
 ## 2. Reply
 
-Show the commands from `commands.md`, one line each: the command, what it does, and when to use it. Translate to the athlete's language. Do not add commands that are not in the list, and never invent features.
+Show the commands from the commands notes, one line each: the command, what it does, and when to use it. Translate to the athlete's language. Do not add commands that are not in the list, and never invent features.
 
 Put first, under **Start here**, the one or two that fit the athlete now:
 - No profile: `/setup`.

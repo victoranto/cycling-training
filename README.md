@@ -21,7 +21,7 @@ It speaks your language, uses your units, plans around your real week and your r
 
 You can also just talk to it ("I'm wrecked, should I still do the intervals?"); Claude picks the right command.
 
-In Claude Code, commands are namespaced: `/victoranto-cycling-coach:setup`, `/victoranto-cycling-coach:today`, and so on.
+In Claude Code, each command is prefixed with the plugin name and a colon, so `/setup` becomes the plugin name, a colon, then `setup`.
 
 ## How it coaches
 

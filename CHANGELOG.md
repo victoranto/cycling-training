@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10 - 2026-12-14
+
+- Directory policy fixes, third pass: removed terminal commands from CONTRIBUTING, the plugin-name-with-colon example from the README, `dry_run` parameter text, loose file names in four skills, and slash-joined words in the profile template.
+
 ## 0.1.9 - 2026-12-14
 
 - Directory policy fixes, second pass: the shared method files no longer name each other by file name, and the profile template is plain text instead of a code block.
