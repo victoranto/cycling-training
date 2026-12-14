@@ -20,49 +20,51 @@ If the profile exists in more than one place (Project instructions, memory, a do
 Keep the profile compact. Use this structure:
 
 ## Cycling Training profile
-Updated: year-month-day
+Updated: date of last change
 
 **Preferences**
-- Language: …            - Units: metric or imperial
+- Language: to fill
+- Units: metric or imperial
 - Coach tone: gentle, direct or very demanding
 - Write sessions to calendar: yes (via Stas to Intervals.icu) or no
-- Injuries / limitations: …
+- Injuries / limitations: to fill
 
 **Athlete**
-- Age: …   Weight: … (for W/kg only)
-- Riding experience: … years · longest event: …
+- Age: to fill
+- Weight: to fill (for W/kg only)
+- Riding experience: to fill years; longest event: to fill
 
 **Performance**
-- FTP: … W (method: 20-minute test, ramp, app estimate or unknown · date: … · status: tested or provisional) · W/kg: …
-- Next FTP test: … (if planned)
-- Max HR / threshold HR: … (or unknown)
+- FTP: to fill W (method: 20-minute test, ramp, app estimate or unknown; date: to fill; status: tested or provisional); W/kg: to fill
+- Next FTP test: to fill (if planned)
+- Max HR / threshold HR: to fill (or unknown)
 - Zones: Coggan default or own zones from Intervals or Strava
 
 **Yearly distance goal** (optional)
-- … km (or mi) in year · counts: road, gravel, indoor (as the athlete chose) · or "none"
+- to fill km (or mi) in year; counts: road, gravel, indoor (as the athlete chose); or "none"
 
-**Races** (A = season goal, full taper · B = important, short taper · C = training race)
+**Races** (A = season goal, full taper; B = important, short taper; C = training race)
 One line per race: priority, name, date, distance, elevation, surface, format or cut-off, goal.
 
 **Availability**
-- Weekly: … (days, hours, long-ride day)
-- Indoor season: from … to … · trainer + app: …
+- Weekly: to fill (days, hours, long-ride day)
+- Indoor season: from start date to end date; trainer + app: to fill
 
 **Equipment**
-- Bikes: … (which have a power meter)
+- Bikes: to fill (which have a power meter)
 - HR sensor: chest, arm or wrist
 
 **Other activities**
-- … (what, how often, which days) · coach programs them or only fits them in
+- to fill (what, how often, which days); coach programs them or only fits them in
 
 **Current status** (optional, temporary; remove when it ends)
-- Off the bike: from … to … (or open-ended, with a check-in date) · reason: travel, break, no bike, injury/illness or not specified · doing instead: running, gym, swimming, hiking, …
+- Off the bike: from start date to end date (or open-ended, with a check-in date); reason: travel, break, no bike, injury/illness or not specified; doing instead: running, gym, swimming, hiking or other
 - Restrictions (injury/illness only): as the athlete reports them from their doctor or physio, in their own words
 
 Registered and closed with `/time-off`.
 
 **Connected sources**
-- Strava: yes or no · Stas (Intervals.icu): yes or no · Garmin: through Strava or Intervals sync
+- Strava: yes or no; Stas (Intervals.icu): yes or no; Garmin: through Strava or Intervals sync
 
 A wrist HR sensor is less reliable on the bike: when the profile says wrist, lean more on RPE and power.
 

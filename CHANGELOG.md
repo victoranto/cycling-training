@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.11 - 2026-12-14
+
+- Directory policy fixes, fourth pass: the profile template uses plain words instead of the ellipsis character, and the research references list DOI numbers as plain text.
+
 ## 0.1.10 - 2026-12-14
 
 - Directory policy fixes, third pass: removed terminal commands from CONTRIBUTING, the plugin-name-with-colon example from the README, `dry_run` parameter text, loose file names in four skills, and slash-joined words in the profile template.
