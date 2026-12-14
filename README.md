@@ -46,15 +46,12 @@ Requires a paid plan with code execution enabled (Settings > Capabilities).
 3. Install **Cycling Training**.
 
 **From a zip:**
-1. Download `victoranto-cycling-coach-<version>.zip` from [Releases](https://github.com/victoranto/cycling-training/releases).
+1. Download the latest zip from [Releases](https://github.com/victoranto/cycling-training/releases).
 2. Go to **Customize > Plugins > Add > Upload plugin** and select the zip.
 
 ### Claude Code
 
-```
-/plugin marketplace add victoranto/cycling-training
-/plugin install victoranto-cycling-coach@victoranto
-```
+Add this repository as a plugin marketplace from the plugin manager, then install **Cycling Training** from it.
 
 ### First run
 
@@ -79,18 +76,9 @@ The plugin has no servers and sends nothing to the author or to third parties. R
 
 ## Repository layout
 
-```
-.claude-plugin/marketplace.json     marketplace definition
-plugins/victoranto-cycling-coach/   the plugin
-  .claude-plugin/plugin.json
-  skills/<command>/SKILL.md         one folder per command
-  skills/<command>/references/      copies of shared/ (generated)
-shared/                             the coaching method and evidence (edit here)
-scripts/sync-shared.sh              copies shared/ into every skill
-scripts/build-zip.sh                builds dist/victoranto-cycling-coach-<version>.zip
-```
+The repository has a marketplace definition, the plugin folder (one skill per command, each with a generated copy of the shared method files), the `shared/` folder with the coaching method and evidence, and two helper scripts for syncing and packaging.
 
-Edit the method in `shared/`, run `scripts/sync-shared.sh`, and commit both.
+Edit the method in `shared/`, run the sync script, and commit both.
 
 ## Contributing
 

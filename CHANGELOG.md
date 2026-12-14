@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8 - 2026-12-14
+
+- Directory policy fixes: removed install command blocks from the READMEs, simplified the profile template (no pipe-separated options or arrows) and reworded text the automatic check read as commands.
+
 ## 0.1.7 - 2026-11-10
 
 - Removed the unrecognized `privacyPolicyUrl` key from `plugin.json`; the privacy policy is now linked from a "Privacy" section in both READMEs.

@@ -21,12 +21,12 @@ Keep the profile compact. Use this structure:
 
 ```markdown
 ## Cycling Training profile
-Updated: YYYY-MM-DD
+Updated: year-month-day
 
 **Preferences**
-- Language: …            - Units: metric | imperial
-- Coach tone: gentle | direct | very demanding
-- Write sessions to calendar: yes (via Stas → Intervals.icu) | no
+- Language: …            - Units: metric or imperial
+- Coach tone: gentle, direct or very demanding
+- Write sessions to calendar: yes (via Stas to Intervals.icu) or no
 - Injuries / limitations: …
 
 **Athlete**
@@ -34,17 +34,16 @@ Updated: YYYY-MM-DD
 - Riding experience: … years · longest event: …
 
 **Performance**
-- FTP: … W (method: 20' test | ramp | app estimate | unknown · date: … · status: tested | provisional) · W/kg: …
+- FTP: … W (method: 20-minute test, ramp, app estimate or unknown · date: … · status: tested or provisional) · W/kg: …
 - Next FTP test: … (if planned)
 - Max HR / threshold HR: … (or unknown)
-- Zones: Coggan default | own zones in Intervals/Strava
+- Zones: Coggan default or own zones in Intervals/Strava
 
 **Yearly distance goal** (optional)
-- … km (or mi) in YYYY · counts: road, gravel, indoor (as the athlete chose) · or "none"
+- … km (or mi) in year · counts: road, gravel, indoor (as the athlete chose) · or "none"
 
 **Races** (A = season goal, full taper · B = important, short taper · C = training race)
-| Priority | Name | Date | Distance | Elevation | Surface | Format / cut-off | Goal |
-|---|---|---|---|---|---|---|---|
+One line per race: priority, name, date, distance, elevation, surface, format or cut-off, goal.
 
 **Availability**
 - Weekly: … (days, hours, long-ride day)
@@ -52,13 +51,13 @@ Updated: YYYY-MM-DD
 
 **Equipment**
 - Bikes: … (which have a power meter)
-- HR sensor: chest | arm | wrist
+- HR sensor: chest, arm or wrist
 
 **Other activities**
-- … (what, how often, which days) · coach programs them | coach only fits them in
+- … (what, how often, which days) · coach programs them or only fits them in
 
 **Current status** (optional, temporary; remove when it ends)
-- Off the bike: from … to … (or open-ended, with a check-in date) · reason: travel | break | no bike | injury/illness | not specified · doing instead: running | gym | swimming | hiking | …
+- Off the bike: from … to … (or open-ended, with a check-in date) · reason: travel, break, no bike, injury/illness or not specified · doing instead: running, gym, swimming, hiking, …
 - Restrictions (injury/illness only): as the athlete reports them from their doctor or physio, in their own words
 
 Registered and closed with `/time-off`.

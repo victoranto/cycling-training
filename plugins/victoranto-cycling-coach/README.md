@@ -4,13 +4,7 @@ A personal cycling coach for road, gravel and ultra-distance riders.
 
 ## Install
 
-In Claude Code:
-
-```
-/plugin install victoranto-cycling-coach --marketplace victoranto/cycling-training
-```
-
-On claude.ai: Customize > Plugins > Add > Add marketplace, and enter `https://github.com/victoranto/cycling-training`.
+On claude.ai: Customize > Plugins > Add > Add marketplace, and enter https://github.com/victoranto/cycling-training. In Claude Code, add the same repository from the plugin manager.
 
 ## Use it
 
