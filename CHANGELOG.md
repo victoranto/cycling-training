@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.14 - 2026-12-14
+
+- Added a contact email to the plugin author details.
+
 ## 0.1.13 - 2026-12-14
 
 - Directory policy fixes, sixth pass: the plugin README no longer has install steps or web addresses; install and privacy details stay in the repository's top-level README.
