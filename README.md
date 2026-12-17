@@ -11,12 +11,16 @@ It speaks your language, uses your units, plans around your real week and your r
 | Command | What it does |
 |---|---|
 | `/setup` | Checks your connected data, then builds your athlete profile: language, units, FTP, races with A/B/C priority (distance, date, elevation, surface, format, goal), availability, equipment, other sports and preferences. Also updates it later ("new FTP 255"). |
+| `/season` | Builds your season plan from today to your A race: blocks with dates and focus, weekly hours, deloads, FTP tests, B and C races, long-ride and gut-training progression. Every weekly plan then follows it, and it re-plans when life moves it. |
 | `/plan-week` | Plans the week around your availability, fatigue and races: key sessions, long ride, other sports, deloads and tapers, with watts, HR and RPE. Can write it to Intervals.icu after you confirm. |
 | `/today` | Shows today's planned session as planned, with execution notes and fueling. Only proposes a change when there is a reason: you are tired, ill, short on time, or recovery data is off. |
 | `/analyze` | Analyzes a ride or training day (power, HR, RPE, volume, elevation, fueling, load), compares it with the plan and decides the next session. Asks for RPE and what you ate if missing. Ask for a "summary" for a one-screen version. |
+| `/ftp-test` | Picks the FTP test that fits you (ramp, 20 minutes, 2 × 8 minutes or an estimate from your rides), lays it out, then reads the result, checks it, and updates your FTP, zones and next test. |
+| `/race` | Race plan: race week with the right taper, pacing in watts, HR and RPE by section, race morning, kit checklist, sleep and time budget for ultras, and what to do when things go wrong. |
 | `/time-off` | Registers a period off the bike (travel, season break, no bike, injury or illness), plans around it with the sports you can do, and plans the return to the bike. Closes the period when you are back. |
 | `/guide` | Lists what the coach can do, with one line per command, and suggests where to start for your situation. |
 | `/fueling` | Builds a fueling plan for a long ride or race: carbs per hour, bottles, sodium, what to carry, where to resupply, before and after, and gut training for key races. |
+| `/weekly` | Weekly check-in: last week planned against done, recovery, where you stand in your season, and next week's plan. Can run on a schedule (for example Sunday evening); then it only reports and proposes. |
 | `/review` | Reviews the last month (or block, or season): load trends, compliance, intensity, best efforts and W/kg, durability on long rides, progress towards your A race, and what to change next. |
 
 You can also just talk to it ("I'm wrecked, should I still do the intervals?"); Claude picks the right command.
@@ -31,6 +35,8 @@ In Claude Code, each command is prefixed with the plugin name and a colon, so `/
 - FTP is a moving reference, checked against how your sessions actually go; it tells you when to re-test.
 - Exact single watts for ERG trainer sessions, ranges outdoors, HR and RPE for bikes without a power meter.
 - Nothing is invented: if data is missing, it asks.
+- A season plan frames every week, and is re-planned from today when reality moves away from it.
+- Reviews, season and race plans and full ride analyses can come as a private visual page with charts (weekly load, time in zones, power curve, durability, race elevation profile with targets).
 
 The method is backed by the studies listed in [`shared/evidence.md`](shared/evidence.md) (intensity distribution, durability, tapering, FTP validity, load monitoring, strength training and the 2026 UCI position statement on nutrition for cycling).
 
@@ -79,6 +85,8 @@ The plugin has no servers and sends nothing to the author or to third parties. R
 The repository has a marketplace definition, the plugin folder (one skill per command, each with a generated copy of the shared method files), the `shared/` folder with the coaching method and evidence, and two helper scripts for syncing and packaging.
 
 Edit the method in `shared/`, run the sync script, and commit both.
+
+The plugin folder also has an `evals/` folder: behaviour checks (an athlete message plus what a good answer must do) for the Claude Code plugin evaluator. They are left out of the release zip.
 
 ## Contributing
 

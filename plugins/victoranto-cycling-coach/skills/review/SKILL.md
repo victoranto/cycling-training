@@ -11,7 +11,7 @@ description: Reviews a longer training period - last month by default, or the la
 > Never resolve them from the plugin root. If a file is missing,
 > look inside this skill's folder before continuing; do not skip it.
 
-Read `references/coaching-principles.md`, `references/athlete-profile.md`, `references/data-sources.md`, `references/zones-and-sessions.md` and `references/evidence.md` (in this skill's folder).
+Read `references/coaching-principles.md`, `references/athlete-profile.md`, `references/data-sources.md`, `references/zones-and-sessions.md`, `references/evidence.md` and `references/visual-reports.md` (in this skill's folder).
 
 ## 1. Period and data
 
@@ -27,9 +27,10 @@ Read `references/coaching-principles.md`, `references/athlete-profile.md`, `refe
 4. **Performance:** best 5, 20 and 60-min power vs the previous period; W/kg with current weight; whether the FTP needs re-evaluating.
 5. **Durability:** on the long rides, power and HR in the final hour vs the early hours, and how that changed over the period. This matters most for ultra-distance goals.
 6. **Other activities:** how much gym, swimming, running, hiking, and how they interacted with the bike sessions.
-7. **Road to the A race:** weeks left; whether base and specific work are where they should be (for example long enough rides, enough gravel or climbing, fueling rehearsed); what is missing.
-8. **Yearly distance goal** (only if the profile has one): distance so far this year (counting only the riding types the athlete chose, never double counting), % of the goal, distance left, weeks left, km per week needed vs the recent weekly average, and whether they are ahead, on track or behind. If behind, say what weekly increase would close the gap and whether that fits their recovery and plan.
-9. **Recovery:** sleep, resting HR, HRV trends if available; deloads done vs needed.
+7. **Season plan** (if one exists): which blocks the period covered, planned hours and key sessions against done, milestones hit or missed (FTP tests, races, longest ride, gut training). If the gap is large, recommend `/season` to re-plan and say what would change.
+8. **Road to the A race:** weeks left; whether base and specific work are where they should be (for example long enough rides, enough gravel or climbing, fueling rehearsed); what is missing.
+9. **Yearly distance goal** (only if the profile has one): distance so far this year (counting only the riding types the athlete chose, never double counting), % of the goal, distance left, weeks left, km per week needed vs the recent weekly average, and whether they are ahead, on track or behind. If behind, say what weekly increase would close the gap and whether that fits their recovery and plan.
+10. **Recovery:** sleep, resting HR, HRV trends if available; deloads done vs needed.
 
 ## 3. Output
 
@@ -40,4 +41,4 @@ Reply in the profile's language and units.
 - **Adjustments for the next period:** 2-4 concrete changes (for example "add a 5 h ride every two weeks", "bring the deload forward", "FTP test next Tuesday", "move gym legs away from Friday").
 - Warnings that apply (FTP re-test, deload, fatigue pattern, fueling issues on long rides).
 
-**Optional visual page:** offer, in one line, a page with charts (weekly load, time in zones, power curve vs previous period) that the athlete can open on their phone and keep. Build it only if they say yes.
+**Visual page:** follow the visual reports notes. Build it if the profile asks for visual pages; otherwise offer it in one line and build it only if the athlete says yes.

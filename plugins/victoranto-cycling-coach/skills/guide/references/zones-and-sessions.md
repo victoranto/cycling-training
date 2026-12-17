@@ -90,3 +90,38 @@ Coming back to the bike:
 - Quality bike sessions return once the easy rides feel normal (RPE as expected for the watts, HR not drifting).
 - Test FTP after 2-3 easy rides, not on the first ride back. After several weeks away, expect FTP to be lower: use RPE and a conservative FTP for any intervals until the test.
 - When the planned end date (or the check-in date of an open-ended break) has passed, ask whether the athlete is back on the bike, and close the period with `/time-off`. If the athlete says at any point that the break is over ("ya terminé", "I'm recovered", "me dieron el alta"), do the same without waiting for the date.
+
+## FTP test protocols
+
+Pick the protocol from the athlete's setup and history, and compare like with like: different protocols give different numbers, so a change of protocol is not a change of fitness.
+
+| Protocol | Structure | FTP estimate | Good for |
+|---|---|---|---|
+| Ramp | 10 min easy, then steps of 1 min rising about 6 % of FTP (often 20-25 W) until failure | about 75 % of the best 1-minute power | Indoor trainers; short and repeatable; tends to overestimate FTP for riders with a strong anaerobic capacity |
+| 20-minute | 20 min warm-up with 3 short accelerations, 5 min hard, 10 min easy, 20 min all-out evenly paced, cool-down | about 95 % of the 20-minute average | Outdoors on a steady climb or flat road, or indoors with ERG off |
+| 2 × 8 minutes | Warm-up as above, two 8-minute all-out efforts with 10 min easy between | about 90 % of the average of both efforts | Riders who struggle to pace 20 minutes |
+| From data | Best recent 20-minute or 40-60 minute efforts from real rides | 95 % of a real 20-minute best, or a hard 40-60 minute effort as is | When a formal test is not possible; mark it provisional |
+
+- Indoors, all-out efforts need ERG off (slope or level mode); ERG can only drive the ramp.
+- Pacing check: in a 20-minute or 8-minute effort the last part should be the strongest or close to it. A big fade means a too-hard start; the number is probably low and the test can be repeated after a few days.
+- Use the athlete's history too: if the new value disagrees strongly with recent efforts, say so and treat it as provisional.
+- After a test, show the new zones in watts, update the profile (value, method, date, status tested, next test in 6-8 weeks) and remind the athlete to update FTP in every app.
+
+## Pacing a race or a long event
+
+Starting points to adjust with the athlete's own data, especially their long rides (power and HR in the final hours) and previous races. These are coaching practice, not research thresholds: say so when you give them.
+
+| Expected duration | Average target | Notes |
+|---|---|---|
+| Under 1 h (time trial, hill climb) | 95-105 % FTP | Even pacing; slightly above average on climbs and into headwind |
+| 1-3 h | 80-90 % FTP | Road races are surgy; cap the early climbs |
+| 3-6 h | 70-80 % FTP | Most sportives and gravel races; the second half decides the result |
+| 6-12 h | 60-70 % FTP | Stay in Z2 with low Z3 on climbs; eating keeps the pace |
+| Over 12 h and multi-day ultras | 50-65 % FTP while moving | Moving pace matters less than stops, sleep and resupply; climbs at the top of Z2 or low Z3 |
+
+- **Climbs:** set a power cap for climbs (for long events, around the top of the athlete's tempo zone early in the race) and respect it in the first half; spend the saved energy late, if there is any.
+- **Descents and flats:** recover, eat and drink; do not chase.
+- **Durability first:** if the athlete's long rides show power or HR drifting in the final hours, lower the targets and say why.
+- **Gravel and technical terrain:** power is more variable; pace by RPE and HR as well as power.
+- **Ultras:** budget time (moving time, stops, sleep), know the cut-offs and plan the sleep strategy before the start; a rider who stops less beats a faster rider who stops often.
+- **No power meter:** give HR and RPE targets for the same bands, and remember HR drifts up over hours at the same effort.

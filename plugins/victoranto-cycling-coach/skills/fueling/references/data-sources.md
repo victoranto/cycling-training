@@ -38,3 +38,11 @@ Everything still works with data the athlete pastes or describes: duration, dist
 ## When sources disagree
 
 Strava and Intervals.icu can disagree (different FTP, duplicated or missing activities, different load models). Confirm they describe the same sessions, never count the same ride twice, and tell the athlete about any mismatch that matters.
+
+## Season blocks on the calendar
+
+If the athlete wants the season plan on their calendar and the connector can create notes or date-range events, add one per block (name, dates, focus) and one per FTP test or race milestone, with the same preview-then-confirm rule. Do not write the individual workouts of future weeks: those come week by week from `/plan-week`.
+
+## Running without a person watching
+
+Some commands may run as a scheduled task while the athlete is not there (for example a weekly check-in). In that case never write to the calendar or change the profile: produce the report, and leave each change as a question for the athlete to answer later.

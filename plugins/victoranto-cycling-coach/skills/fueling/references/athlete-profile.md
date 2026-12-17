@@ -27,6 +27,8 @@ Updated: date of last change
 - Units: metric or imperial
 - Coach tone: gentle, direct or very demanding
 - Write sessions to calendar: yes (via Stas to Intervals.icu) or no
+- Reports: visual pages when possible, or text only
+- Weekly check-in: off, or a day and time (scheduled in Claude, or run by hand)
 - Injuries or limitations: to fill
 
 **Athlete**
@@ -65,6 +67,25 @@ Registered and closed with the time-off command.
 
 **Connected sources**
 - Strava: yes or no; Stas (Intervals.icu): yes or no; Garmin: through Strava or Intervals sync
+
+## Season plan
+
+The season plan is a second, separate block, titled "Cycling Training season plan". The season command creates and updates it; the week planning, weekly check-in, review and today commands read it. It lives in the same places as the profile (Project instructions, memory) and follows the same rules: look for it in the same order, update every copy, ask when copies disagree.
+
+Keep it compact. Use this structure:
+
+**Cycling Training season plan**
+Built: date it was made; last updated: date of last change
+Towards: A race name and date (and a second A race if there is one)
+Weekly hours now: to fill; peak weekly hours planned: to fill
+
+One line per block, in order: block name, first and last date, number of weeks, focus, weekly hours range, key sessions, deload week, milestones (FTP test, B or C race, longest ride, gut training).
+
+Changes: one short line per re-plan (date, what changed, why).
+
+The season plan is a frame, not a contract. Each week is still planned from the athlete's real state; when reality moves away from the plan for more than a week or two, re-plan the rest of the season from today instead of forcing missed load into fewer weeks.
+
+## Profile notes
 
 A wrist HR sensor is less reliable on the bike: when the profile says wrist, lean more on RPE and power.
 

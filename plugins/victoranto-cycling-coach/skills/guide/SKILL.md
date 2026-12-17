@@ -24,8 +24,10 @@ Show the commands from the commands notes, one line each: the command, what it d
 Put first, under **Start here**, the one or two that fit the athlete now:
 - No profile: `/setup`.
 - An active period off the bike in the profile, or past its end or check-in date: `/time-off` and `/today`.
-- A race within about 3 weeks: `/plan-week` and `/fueling`.
-- Otherwise, a ride finished recently and not analyzed: `/analyze`; if it is the start of the week: `/plan-week`; else `/today`.
+- A race within about 3 weeks: `/race` and `/fueling`.
+- An A race and no season plan: `/season`.
+- FTP provisional or a test due: `/ftp-test`.
+- Otherwise, a ride finished recently and not analyzed: `/analyze`; if it is the end or start of the week: `/weekly`; else `/today`.
 
 If you cannot tell, do not guess: show the plain list.
 

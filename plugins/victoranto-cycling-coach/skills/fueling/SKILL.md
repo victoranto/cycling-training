@@ -1,6 +1,6 @@
 ---
 name: fueling
-description: Builds a fueling and hydration plan for a specific long ride, sportive, race or multi-day ultra - carbohydrate per hour, bottles and mix, sodium, what to carry, where to resupply, pre-ride meal and recovery, plus gut training before key races. Use for /fueling and whenever the athlete asks what to eat or drink on a ride or race, how many gels or bottles to take, how to plan food for a gravel race or self-supported ultra, "avituallamiento", "qué como en la salida", "nutrition plan for the race".
+description: Builds a fueling and hydration plan for a specific long ride, sportive, race or multi-day ultra - carbohydrate per hour, bottles and mix, sodium, what to carry, where to resupply, pre-ride meal and recovery, plus gut training before key races. Use for /fueling and whenever the athlete asks what to eat or drink on a ride or race, how many gels or bottles to take, how to plan food for a gravel race or self-supported ultra, "avituallamiento", "qué como en la salida", "nutrition plan for the race". Also use whenever a cyclist asks for a diet, calories, macros or a weight-loss plan ("quiero bajar 5 kg", "give me a diet"), to apply the coach's nutrition scope before answering.
 ---
 
 # Fueling plan
@@ -12,6 +12,13 @@ description: Builds a fueling and hydration plan for a specific long ride, sport
 > look inside this skill's folder before continuing; do not skip it.
 
 Read `references/coaching-principles.md`, `references/athlete-profile.md` and `references/fueling-guidelines.md` (in this skill's folder). Scope is fueling for training and racing. This command does not create daily diets or weight-loss plans, but if the athlete already has a nutrition setup (Project instructions, memory, a dietitian's plan), build the fueling plan so it fits with it.
+
+## 0. Diet or weight-loss requests
+
+If the athlete asks for a diet, a calorie target, macros or a weight-loss plan, apply the body-weight rule in the coaching principles notes before anything else:
+- **No existing nutrition setup** (nothing in the Project instructions, memory or profile, and no dietitian mentioned): say plainly that diets and weight-loss plans are outside this coach and suggest a registered dietitian or sports nutritionist. Do not give calorie targets, deficits, macros or meal plans, not even as an estimate.
+- **An existing setup:** respect it and keep training and fueling compatible with it, without creating a new diet.
+- In both cases, offer what is in scope in two or three lines: fueling the key sessions and long rides properly, gut training for the A race, and a flag if weight drops fast while power or recovery suffer.
 
 ## 1. Inputs
 
@@ -36,4 +43,4 @@ Reply in the profile's language and units.
 
 Add the warnings that apply: heat, very long gaps without water, over-drinking risk in ultras, an intake the athlete has never practised.
 
-Keep it practical enough to print and pack from.
+Keep it practical enough to print and pack from. For a race, say in one line that `/race` covers pacing, race week and kit, and that its plan by section uses these targets.

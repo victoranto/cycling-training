@@ -11,7 +11,7 @@ description: Analyzes a completed ride or training day (all sports, bike first) 
 > Never resolve them from the plugin root. If a file is missing,
 > look inside this skill's folder before continuing; do not skip it.
 
-Read `references/coaching-principles.md`, `references/athlete-profile.md`, `references/data-sources.md`, `references/zones-and-sessions.md` and `references/fueling-guidelines.md` (in this skill's folder).
+Read `references/coaching-principles.md`, `references/athlete-profile.md`, `references/data-sources.md`, `references/zones-and-sessions.md`, `references/fueling-guidelines.md` and, for the full report, `references/visual-reports.md` (in this skill's folder).
 
 ## Parameters
 
@@ -26,6 +26,8 @@ The athlete can give them in plain language when invoking (for example "/analyze
 | Format | summary, short, brief | Full report |
 
 **Ask first.** If RPE or fueling is missing, ask for both in one short message before analyzing, and wait. With several sessions, ask RPE and intake for each (or one overall if the athlete prefers). If they say they don't remember or took nothing, record that ("no intake") instead of insisting.
+
+**FTP tests and races.** If the session was an FTP test, hand over to `/ftp-test` to read the result. If it was a race, also compare pacing, fueling and the result with the race plan (if one exists) and close with what it means for the season plan.
 
 ## Getting the data
 
@@ -65,6 +67,8 @@ If the bike had no power meter, use HR, RPE, speed and elevation.
 - 2-3 lines: what went well, what did not, signs of fatigue or progress.
 - The next session, concrete: duration, objective, zones/watts, intervals and recoveries, adjusted to state and availability. If a planned session exists, say whether it stands or should change, following the same rule as `/today` (change only for a real reason).
 - Explicit warning if the plan should change, the FTP should be re-tested, or a deload is due.
+
+**8. Visual page:** follow the visual reports notes (build it if the profile asks for visual pages, otherwise offer it in one line).
 
 ## Summary mode
 

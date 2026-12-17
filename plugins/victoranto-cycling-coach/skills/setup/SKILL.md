@@ -79,12 +79,14 @@ If they have no races yet, plan by goals (raise FTP, endurance) until they choos
 **Block 6 - Preferences**
 - Coach tone: gentle, direct, very demanding.
 - Write planned sessions to Intervals.icu via Stas? (only offer if Stas is connected; every write is still previewed and confirmed)
+- Reports: visual pages with charts when possible, or text only?
+- Weekly check-in: would they like one each week (for example Sunday evening), and should it run on a schedule? Explain that a scheduled check-in only reports and proposes; it never changes the calendar on its own. Set it up with `/weekly` after setup.
 - Injuries, pain or limitations to keep in mind.
 
 ## Close
 
 1. Show the complete profile using the template in `references/athlete-profile.md` (in this skill's folder) and ask the athlete to confirm or correct it.
 2. Save it: to Claude's memory if memory is available, and give the full profile block, ready to copy, to paste into the Project instructions. Say plainly if memory is not available so they know the pasted block is what persists.
-3. Start with something useful right away: offer the first week (`/plan-week`), with an FTP test in it if FTP is unknown or stale.
+3. Start with something useful right away: if there is an A race, offer the season plan (`/season`) first and then the first week; otherwise offer the first week (`/plan-week`). If FTP is unknown or stale, the first week includes a test (`/ftp-test` lays it out).
 
 Never put the athlete's data anywhere public, and never ask for passwords, account numbers or ID documents.

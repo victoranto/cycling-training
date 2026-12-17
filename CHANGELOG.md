@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.0 - 2026-12-17
+
+Season, race and visual reports (the planned 0.2 and 0.3, released together).
+
+- New `/season`: season plan from today to the A race (blocks, weekly hours, deloads, FTP tests, B and C races, long-ride and gut-training progression), saved as a second block next to the profile. Build, check and update modes; re-plans from today when reality drifts. Can add blocks and milestones to Intervals.icu as notes after confirmation.
+- New `/race`: race week by priority, pacing targets by duration and by section with a climbing cap and the athlete's durability, race morning, kit checklist, ultra time and sleep budget, contingencies and the days after.
+- New `/ftp-test`: protocol choice (ramp, 20 minutes, 2 × 8 minutes, estimate from data), test session layout, result reading with pacing and plausibility checks, new zones, profile update and next test.
+- New `/weekly`: weekly check-in with next week's plan. Can run as a scheduled task; unattended runs never write to the calendar or the profile.
+- Visual reports: a shared note on when and how to build a private page with charts for `/review`, `/analyze`, `/season`, `/race` and `/weekly`. New profile preference "Reports".
+- Profile: new preferences (Reports, Weekly check-in) and the season plan block.
+- Method: FTP test protocols table and a pacing guide by event duration.
+- Existing commands now use the season plan (`/plan-week`, `/review`, `/today`, `/time-off`), hand over FTP tests and races (`/analyze`, `/today`), and suggest the new commands (`/guide`, `/setup`, `/fueling`).
+- Evals: 13 behaviour checks for the plugin evaluator (not in the release zip).
+- Fix: a request for a diet or weight-loss plan made without any command now loads `/fueling`, which applies the nutrition scope (found by the evals: before, Claude could answer with a full calorie and macro plan).
+- Fix: ERG sessions give one exact wattage for warm-up and cool-down steps too, never a ramp written as a range.
+- Repository: the directory-policy cleanups of 0.1.11 and 0.1.12 (DOI numbers as plain text, plain-text profile template) are now in `shared/` too, so running the sync script no longer brings back the old text.
+
 ## 0.1.15 - 2026-12-14
 
 - Author details are back to what the live listing has, so the name, display name and author match it.

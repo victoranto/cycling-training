@@ -12,5 +12,5 @@ OUT="$ROOT/dist/victoranto-cycling-coach-$VERSION.zip"
 rm -f "$OUT"
 
 cd "$ROOT/plugins"
-zip -r -q "$OUT" victoranto-cycling-coach -x '*.DS_Store'
+zip -r -q "$OUT" victoranto-cycling-coach -x '*.DS_Store' 'victoranto-cycling-coach/evals/*'
 echo "built $OUT"

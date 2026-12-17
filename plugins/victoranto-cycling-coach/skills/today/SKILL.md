@@ -21,7 +21,8 @@ The point of this command is to **show the plan, not to invent a new session eve
 2. Read today's planned events from the calendar (Stas / Intervals.icu).
 3. If there is no calendar, use the week planned with `/plan-week` in this Project or memory.
 4. **If the profile says the athlete is off the bike:** show the planned alternative session (run, gym, swim...) the same way. If nothing is planned, propose one from the sports they can do. If the planned end date (or the check-in date of an open-ended period, such as an injury) has passed, ask whether they are back on the bike. If they say the break is over at any point, or confirm, close the period with `/time-off` before showing a session.
-5. **If nothing is planned:** say so plainly. Offer to plan today (a short proposal) or the week (`/plan-week`). Do not silently make up a session and present it as the plan.
+5. **Race or test day:** if a race from the profile is today or tomorrow, show the race-morning timeline, warm-up and pacing targets (from `/race` if a race plan exists in this Project or memory; otherwise offer `/race`). If today is an FTP test, show it with its protocol and cues from the zones and sessions notes, and say `/ftp-test` will read the result.
+6. **If nothing is planned:** say so plainly. Offer to plan today (a short proposal) or the week (`/plan-week`). Do not silently make up a session and present it as the plan.
 
 ## 2. Check whether the plan still fits
 
@@ -38,7 +39,7 @@ If the athlete gave no context and there is no recovery data, ask one short ques
 ## 3. Output
 
 **If the plan stands:**
-- The session exactly as planned: duration, objective, structure table with watts (+% FTP), HR, RPE. Exact single watts if it is an ERG trainer session; ranges outdoors; HR/RPE if the bike has no power meter.
+- The session exactly as planned: duration, objective, structure table with watts (+% FTP), HR, RPE. Exact single watts for every step of an ERG trainer session, warm-up and cool-down included (split a ramp into steps, each with one value); ranges outdoors; HR/RPE if the bike has no power meter.
 - Execution notes: one or two concrete cues (for example "if reps 3-4 can't hold 228 W, stop at 3").
 - Fueling: before (what and when), during (g/h, bottles, sodium if hot or long), after. For sessions under 75 minutes, keep this to one line.
 

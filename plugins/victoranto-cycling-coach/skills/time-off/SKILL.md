@@ -48,7 +48,8 @@ The reason is optional. Never ask for medical details, never name or assess a di
    - planned workouts in the calendar that fall inside the period (offer to remove them, preview first, never silently);
    - a B or C race in or right after the period (ask whether they still do it; do not decide for them);
    - an FTP test that was planned (it moves to after the return);
-   - the A race, only if the break clearly threatens the plan, with one honest sentence.
+   - the A race, only if the break clearly threatens the plan, with one honest sentence;
+   - the season plan, if one exists: which block the break falls in, and an offer to update it with `/season` (ask first).
 4. **Ask before planning:** "Do you want me to plan the week with this now?" Run `/plan-week` only on a yes. Do not plan unasked.
 
 ## Coming back
@@ -56,7 +57,8 @@ The reason is optional. Never ask for medical details, never name or assess a di
 1. Confirm the return date, and for an injury ask whether the professional has cleared them to ride. If not cleared, keep the period open and move the check-in date.
 2. Remove the `Current status` lines from the profile and save it.
 3. If the break lasted more than about 2-3 weeks, or the FTP is old, mark the FTP **provisional** and note the next test (after 2-3 easy rides, never the first ride back).
-4. Say the return rules in a few lines (easy Z1-Z2, shorter than before, quality returns when easy rides feel normal) and offer `/plan-week` for the first week back. Ask before planning, as above.
+4. If a season plan exists and the break moved it, offer `/season` to re-plan from the return date.
+5. Say the return rules in a few lines (easy Z1-Z2, shorter than before, quality returns when easy rides feel normal) and offer `/plan-week` for the first week back. Ask before planning, as above.
 
 ## Output
 
