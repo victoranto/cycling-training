@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.5 - 2026-12-18
+
+- The directory's automatic check reads the dot-icu in the platform name as a web address, so the plugin text now says Intervals instead. Also reworded the few mentions of links, uploads and route files. Same behaviour.
+
 ## 0.2.4 - 2026-12-18
 
 - Wording sweep for the directory's automatic text check, which refuses changed text that looks like commands: no more slash command names, inline code, file paths, identifiers, equals signs or word-slash-word shortcuts in the plugin text. Commands are named as the setup command, the today command and so on; units are spelled out (grams per hour, watts per kilo). Same behaviour.

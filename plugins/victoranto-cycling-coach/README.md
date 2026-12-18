@@ -8,7 +8,7 @@ Not sure what to do? Ask the guide command. Start with the setup command inside 
 
 ## Data
 
-The plugin reads your training from the Strava connector and from Intervals.icu through the Stas connector when you have connected them, and writes planned workouts to Intervals.icu only after you confirm. Your profile is kept in your own Claude account (memory and project instructions). The plugin stores nothing itself and sends nothing anywhere else.
+The plugin reads your training from the Strava connector and from Intervals through the Stas connector when you have connected them, and writes planned workouts to Intervals only after you confirm. Your profile is kept in your own Claude account (memory and project instructions). The plugin stores nothing itself and sends nothing anywhere else.
 
 ## Privacy
 

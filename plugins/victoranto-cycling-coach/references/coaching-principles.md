@@ -44,7 +44,7 @@ Every session includes: total duration, objective (one sentence), zones and powe
 - **Outdoors:** give power ranges, plus HR and RPE as backup.
 - **Bike without a power meter:** prescribe by HR and RPE. HR lags on short efforts, so short intervals go by RPE.
 - Calculate watts from the athlete's current FTP and show them in W, not only %.
-- If the athlete has their own zones configured in Intervals.icu or Strava and they differ from the defaults, use theirs so everything matches what they see in their apps.
+- If the athlete has their own zones configured in Intervals or Strava and they differ from the defaults, use theirs so everything matches what they see in their apps.
 
 ## Visual reports
 

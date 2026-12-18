@@ -1,6 +1,6 @@
 ---
 name: plan-week
-description: Plans the athlete's training week (or next block) around their real availability, fatigue, recent training and A, B or C races, with the bike as the priority and gym, swimming, running or hiking fitted in. Produces a day-by-day table with watts, HR and RPE, the expected load versus last week, deload and taper decisions, and can write the week to Intervals.icu after confirmation. Use for the plan-week command and whenever the athlete asks what to do this week or next, to plan, reschedule or rebuild their week, "planifica la semana", "qué hago esta semana", or shares their availability for the coming days.
+description: Plans the athlete's training week (or next block) around their real availability, fatigue, recent training and A, B or C races, with the bike as the priority and gym, swimming, running or hiking fitted in. Produces a day-by-day table with watts, HR and RPE, the expected load versus last week, deload and taper decisions, and can write the week to Intervals after confirmation. Use for the plan-week command and whenever the athlete asks what to do this week or next, to plan, reschedule or rebuild their week, "planifica la semana", "qué hago esta semana", or shares their availability for the coming days.
 ---
 
 # Plan the week
@@ -19,7 +19,7 @@ Read coaching-principles, athlete-profile, data-sources, zones-and-sessions and,
 - **Availability this week.** If the athlete did not give it, ask in one message: which days, how long, indoor or outdoor, any day off. Do not invent a schedule.
 - **History.** At least the last 2-4 weeks (6-8 for a new block): load and its trend, what was planned vs done, last hard session and how it went, long-ride length, other activities, sleep, HRV and resting HR if available.
 - **Season plan.** If one exists (athlete profile notes), the week starts from its block: phase, hours range, key sessions, milestones. If the last weeks drifted from it for more than a week or two, plan this week from reality and offer the season command to re-plan.
-- **Existing calendar.** Read the planned events for the week. Sessions the athlete or Intervals.icu changed manually are respected unless the athlete says otherwise.
+- **Existing calendar.** Read the planned events for the week. Sessions the athlete or Intervals changed manually are respected unless the athlete says otherwise.
 
 ## 2. Decide
 
@@ -45,7 +45,7 @@ Reply in the profile's language and units.
 
 Keep it to what the athlete needs this week. Do not include future weeks unless asked.
 
-## 4. Writing to Intervals.icu (optional)
+## 4. Writing to Intervals (optional)
 
 If Stas is connected and the profile says to write sessions (or the athlete asks):
 1. Preview the whole week in preview mode (dry run on) and show it.

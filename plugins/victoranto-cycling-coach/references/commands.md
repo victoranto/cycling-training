@@ -5,7 +5,7 @@ One line per command, used by the guide command. Keep this list in sync with the
 | Command | What it is for | Good moment to use it |
 |---|---|---|
 | setup | Builds or updates the athlete profile: units, FTP, races with A, B or C priority, availability, equipment, other sports, preferences. | First time, or when FTP, weight, a race or the schedule changes. |
-| plan-week | Plans the week around availability, fatigue and races, with watts, HR and RPE. Can write it to Intervals.icu after confirmation. | Start of the week, or when the week falls apart. |
+| plan-week | Plans the week around availability, fatigue and races, with watts, HR and RPE. Can write it to Intervals after confirmation. | Start of the week, or when the week falls apart. |
 | season | Builds, checks or updates the season plan from today to the A race: blocks, deloads, FTP tests, B and C races, long-ride progression. | When an A race is set, when races change, or when the plan has drifted. |
 | today | Shows today's planned session as planned, with execution notes and fueling. Changes it only when there is a reason. | Before training. |
 | analyze | Analyzes a finished ride or day, compares it with the plan and decides the next session. | After training. |

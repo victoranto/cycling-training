@@ -1,6 +1,6 @@
 ---
 name: analyze
-description: Analyzes a completed ride or training day (all sports, bike first) using power, heart rate, RPE, volume, elevation, fueling and accumulated load, compares it with the plan, and decides the next session. Asks for RPE and what was eaten if missing. Offers a one-screen summary mode. Use for the analyze command and whenever the athlete just finished training, shares a ride from Strava, Garmin or Intervals.icu, pastes ride data or a screenshot, or says "analiza el entreno", "how did my ride go", "analyze yesterday".
+description: Analyzes a completed ride or training day (all sports, bike first) using power, heart rate, RPE, volume, elevation, fueling and accumulated load, compares it with the plan, and decides the next session. Asks for RPE and what was eaten if missing. Offers a one-screen summary mode. Use for the analyze command and whenever the athlete just finished training, shares a ride from Strava, Garmin or Intervals, pastes ride data or a screenshot, or says "analiza el entreno", "how did my ride go", "analyze yesterday".
 ---
 
 # Analyze a session
@@ -31,7 +31,7 @@ The athlete can give them in plain language when invoking (for example "the anal
 
 ## Getting the data
 
-Find every session of the chosen date in the connected sources (Strava, Stas and Intervals.icu): summary, power and HR detail and streams when needed, planned events for plan-vs-done, wellness (sleep, resting HR, HRV), FTP and weight from the profile or the summary. Check both sources describe the same sessions and never double count. If nothing is connected, work from what the athlete pastes and say what is missing.
+Find every session of the chosen date in the connected sources (Strava, Stas and Intervals): summary, power and HR detail and streams when needed, planned events for plan-vs-done, wellness (sleep, resting HR, HRV), FTP and weight from the profile or the summary. Check both sources describe the same sessions and never double count. If nothing is connected, work from what the athlete pastes and say what is missing.
 
 Use compact tables (Metric | Value | Reading), one per block; prose only for interpretation and the verdict.
 

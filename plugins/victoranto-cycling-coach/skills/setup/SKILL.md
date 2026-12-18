@@ -1,6 +1,6 @@
 ---
 name: setup
-description: First-time setup and profile updates for the Cycling Training coach. Checks connected data sources (Strava, Stas and Intervals.icu, Garmin), then builds the athlete profile step by step - language, units, FTP, races with A, B or C priority, availability, equipment, other sports, preferences - and saves it. Use when the athlete runs the setup command, says "configurar", "set up my coach", "update my profile, actualizar ficha", reports a new FTP, weight, race, schedule, or when any other Cycling Training command finds no profile.
+description: First-time setup and profile updates for the Cycling Training coach. Checks connected data sources (Strava, Stas and Intervals, Garmin), then builds the athlete profile step by step - language, units, FTP, races with A, B or C priority, availability, equipment, other sports, preferences - and saves it. Use when the athlete runs the setup command, says "configurar", "set up my coach", "update my profile, actualizar ficha", reports a new FTP, weight, race, schedule, or when any other Cycling Training command finds no profile.
 ---
 
 # Setup
@@ -22,10 +22,10 @@ Build (or update) the athlete profile that every other Cycling Training command 
 ## Before the questions
 
 1. **Project check.** If the chat is not inside a Claude Project, recommend creating one first (for example "Cycling Training"), because the profile, history and chats then stay together. Tell them how: create a Project in Claude, open a new chat inside it and run the setup command again. If they prefer to continue here, continue.
-2. **Connections (step 0).** Check which data sources are available in this chat: Strava, Stas (Intervals.icu). Tell the athlete in one short table what is connected, what each one is for, and what is missing:
+2. **Connections (step 0).** Check which data sources are available in this chat: Strava, Stas (Intervals). Tell the athlete in one short table what is connected, what each one is for, and what is missing:
    - Strava: reads completed rides.
-   - Stas: reads training load, wellness and the Intervals.icu calendar, and writes planned workouts to Intervals.icu.
-   - Garmin: no direct connector; data arrives through Strava or Intervals.icu if those syncs are on.
+   - Stas: reads training load, wellness and the Intervals calendar, and writes planned workouts to Intervals.
+   - Garmin: no direct connector; data arrives through Strava or Intervals if those syncs are on.
    If something useful is missing, explain in one line how to connect it (Claude's connector settings) and that it is optional. Do not block setup on it.
 3. **Prefill.** If Strava or Stas are connected, read what you can (FTP, weight, zones, recent volume, planned races) so you only ask for what is missing or needs confirming.
 
@@ -42,7 +42,7 @@ Ask everything at the start, in short blocks, one block per message, waiting for
 **Block 2 - Performance**
 - Current FTP, and how and when it was measured: recent 20-minute test, ramp, app estimate or don't know.
 - Max HR or threshold HR, if known.
-- Own zones configured in Intervals.icu or Strava, or use the default Coggan zones?
+- Own zones configured in Intervals or Strava, or use the default Coggan zones?
 If FTP is unknown, an app estimate or older than ~8 weeks, mark it **provisional** in the profile and note that the first planned week will include a test.
 
 **Block 3 - Races** (this block matters most; explain before asking)
@@ -58,7 +58,7 @@ Then ask how many races are planned and, for each one:
 4. Format: sportive, race, self-supported ultra, stages or multi-day, and any time limit
 5. Goal: finish, a target time, a position
 6. Priority A, B or C (offer to propose one if unsure)
-7. Optional: link or GPX of the route
+7. Optional: a description or file of the route
 
 Then ask, as optional: do they want a yearly distance goal (for example 5,000 km this year)? If yes, ask which riding counts (road, gravel, indoor or virtual) and, if Strava is connected, show the distance done so far this year. Make clear it is for motivation and will not push junk kilometres into the plan.
 
@@ -78,7 +78,7 @@ If they have no races yet, plan by goals (raise FTP, endurance) until they choos
 
 **Block 6 - Preferences**
 - Coach tone: gentle, direct, very demanding.
-- Write planned sessions to Intervals.icu via Stas? (only offer if Stas is connected; every write is still previewed and confirmed)
+- Write planned sessions to Intervals via Stas? (only offer if Stas is connected; every write is still previewed and confirmed)
 - Reports: visual pages with charts when possible, or text only?
 - Weekly check-in: would they like one each week (for example Sunday evening), and should it run on a schedule? Explain that a scheduled check-in only reports and proposes; it never changes the calendar on its own. Set it up with the weekly command after setup.
 - Injuries, pain or limitations to keep in mind.

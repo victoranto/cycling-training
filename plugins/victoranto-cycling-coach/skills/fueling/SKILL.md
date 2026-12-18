@@ -24,7 +24,7 @@ If the athlete asks for a diet, a calorie target, macros or a weight-loss plan, 
 
 Use what you already have and ask once, in one message, for what is missing:
 
-- **The ride or race:** a race from the profile, a planned session, or a route and GPX the athlete shares. From it: distance, elevation, expected duration (estimate from the athlete's recent speed on similar terrain if not given, and say it is an estimate), intensity, surface.
+- **The ride or race:** a race from the profile, a planned session, or a route or route file the athlete shares. From it: distance, elevation, expected duration (estimate from the athlete's recent speed on similar terrain if not given, and say it is an estimate), intensity, surface.
 - **Conditions:** expected temperature. If the date is close and web search is available, check the forecast.
 - **Logistics:** how many bottles and their size, where water or food is available (fountains, shops, feed zones, opening hours for long or night riding), whether it is self-supported.
 - **The athlete:** what sits well and what does not, products they already use (gels, drink mix, bars, real food), body weight for per-kg figures, and whether they have trained high intakes before.

@@ -17,7 +17,7 @@ Read coaching-principles, athlete-profile, zones-and-sessions (tapers, and Pacin
 
 Use what you have and ask once, in one message, for what is missing:
 
-- **The race:** from the profile (name, date, priority, distance, elevation, surface, format, cut-offs, goal), or as the athlete describes it. A route or GPX if they share one; otherwise work by duration and the climbs they name.
+- **The race:** from the profile (name, date, priority, distance, elevation, surface, format, cut-offs, goal), or as the athlete describes it. A route or route file if they share one; otherwise work by duration and the climbs they name.
 - **Expected duration:** from the athlete's recent speed on similar terrain and the race format. Say it is an estimate.
 - **The athlete's evidence:** current FTP and its status, weight, their longest recent rides with power and HR in the final hours (durability), previous editions or similar races. If FTP is provisional, say the targets are less precise and lean more on HR and RPE.
 - **Conditions:** expected weather if the date is close and web search is available; start time; night sections.

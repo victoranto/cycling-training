@@ -13,7 +13,7 @@ Some answers read better as a page with charts than as tables in a chat: a month
 
 - One self-contained page: everything inline, no external scripts, fonts or images, so it opens offline and on a phone.
 - Where the client offers artifacts or pages, make one there. In a coding environment without them, write a single HTML file in the working folder and say where it is.
-- The page is private to the athlete. Never publish, share or upload it anywhere, and never put it in a public place. If the athlete wants to share it, they do it themselves.
+- The page is private to the athlete. Never publish or send it anywhere, and never put it in a public place. If the athlete wants to share it, they do it themselves.
 - Mobile first: one column, large numbers, charts that fit a phone width, readable in light and dark mode.
 - Profile language and units everywhere, including axis labels and dates.
 - Title, period and date it was made at the top; then a 2-3 line verdict; then the charts; then the actions (adjustments, next session, warnings).

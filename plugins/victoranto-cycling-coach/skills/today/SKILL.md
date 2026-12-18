@@ -1,6 +1,6 @@
 ---
 name: today
-description: Shows today's planned training session from the athlete's calendar (Intervals.icu via Stas, or the week planned in Claude) exactly as planned, with execution notes and what to eat and drink, and only proposes a change when there is a real reason - the athlete is tired, ill, short on time, or recovery data is off. Use for the today command and when the athlete asks "what's my session today", "qué toca hoy", "qué entreno hoy", "should I still do my intervals", or says they are tired before training.
+description: Shows today's planned training session from the athlete's calendar (Intervals via Stas, or the week planned in Claude) exactly as planned, with execution notes and what to eat and drink, and only proposes a change when there is a real reason - the athlete is tired, ill, short on time, or recovery data is off. Use for the today command and when the athlete asks "what's my session today", "qué toca hoy", "qué entreno hoy", "should I still do my intervals", or says they are tired before training.
 ---
 
 # Today's session
@@ -18,7 +18,7 @@ The point of this command is to **show the plan, not to invent a new session eve
 ## 1. Find today's plan
 
 1. Check that nothing has been completed today already (completed activities for today's date). If a session is already done, say so and offer the analyze command instead.
-2. Read today's planned events from the calendar (Stas and Intervals.icu).
+2. Read today's planned events from the calendar (Stas and Intervals).
 3. If there is no calendar, use the week planned with the plan-week command in this Project or memory.
 4. **If the profile says the athlete is off the bike:** show the planned alternative session (run, gym, swim...) the same way. If nothing is planned, propose one from the sports they can do. If the planned end date (or the check-in date of an open-ended period, such as an injury) has passed, ask whether they are back on the bike. If they say the break is over at any point, or confirm, close the period with the time-off command before showing a session.
 5. **Race or test day:** if a race from the profile is today or tomorrow, show the race-morning timeline, warm-up and pacing targets (from the race command if a race plan exists in this Project or memory; otherwise offer the race command). If today is an FTP test, show it with its protocol and cues from the zones and sessions notes, and say the ftp-test command will read the result.

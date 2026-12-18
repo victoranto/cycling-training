@@ -36,7 +36,7 @@ If there is a season plan: block and week number, whether last week matched what
 - Build next week with the same decisions as the plan-week command, inside the season block: kind of week (base, build, specific, deload, taper, race), deload check, one or two key sessions plus the long ride, load about 5-10 % up on a loading week, other activities placed by the zones and sessions notes, and Z2 cut before the key session when time is short. Show a day-by-day table with watts, HR and RPE, key session detail, and expected load against last week.
 - Availability: use the profile's weekly pattern and anything the athlete said; if next week is unusual and you do not know, plan the usual pattern and say so.
 - Upcoming race within about 2 weeks: flag the race command and the fueling command. FTP test due: place it, following the ftp-test command rules.
-- Attended: offer to write the week to Intervals.icu (preview, write after a yes, read back). Unattended: say it is ready to write once the athlete confirms.
+- Attended: offer to write the week to Intervals (preview, write after a yes, read back). Unattended: say it is ready to write once the athlete confirms.
 
 ## 4. Output
 

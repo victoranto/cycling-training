@@ -39,7 +39,7 @@ Read coaching-principles, athlete-profile, zones-and-sessions (FTP: when to re-e
    If the test looks unreliable, say so, keep the old value or mark the new one provisional, and propose a retest after a few easy days.
 4. **Zones:** show the new power zones in watts (Coggan from the zones table, or the athlete's own zone model scaled to the new FTP).
 5. **Update the profile:** value, method, date, status tested (or provisional if unreliable), next test in about 6-8 weeks or at the end of the current block. Save it as the athlete profile notes describe (memory, and the updated block to paste into the Project instructions). If a season plan exists, update the FTP test milestone.
-6. **Apps:** remind them to update FTP in Intervals.icu, Strava, the head unit and the trainer app. If Stas is connected and can update the platform FTP, offer it, and do it only after a yes. Until the platform matches, planned workouts go in absolute watts (data sources notes).
+6. **Apps:** remind them to update FTP in Intervals, Strava, the head unit and the trainer app. If Stas is connected and can update the platform FTP, offer it, and do it only after a yes. Until the platform matches, planned workouts go in absolute watts (data sources notes).
 
 ## Output
 

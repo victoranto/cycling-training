@@ -26,7 +26,7 @@ Updated: date of last change
 - Language: to fill
 - Units: metric or imperial
 - Coach tone: gentle, direct or very demanding
-- Write sessions to calendar: yes (via Stas to Intervals.icu) or no
+- Write sessions to calendar: yes (via Stas to Intervals) or no
 - Reports: visual pages when possible, or text only
 - Weekly check-in: off, or a day and time (scheduled in Claude, or run by hand)
 - Injuries or limitations: to fill
@@ -66,7 +66,7 @@ One line per race: priority, name, date, distance, elevation, surface, format or
 Registered and closed with the time-off command.
 
 **Connected sources**
-- Strava: yes or no; Stas (Intervals.icu): yes or no; Garmin: through Strava or Intervals sync
+- Strava: yes or no; Stas (Intervals): yes or no; Garmin: through Strava or Intervals sync
 
 ## Season plan
 

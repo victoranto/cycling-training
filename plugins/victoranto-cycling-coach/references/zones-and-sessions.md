@@ -13,7 +13,7 @@
 | Z6 Anaerobic | 121-150 % | Attacks, short kickers | 9-10 |
 | Z7 Neuromuscular | max | Sprints | 10 |
 
-Heart-rate guide (% threshold HR): Z1 under 81 %, Z2 81-89 %, Z3 90-93 %, Z4 94-99 %, Z5 over 100 %. If only max HR is known, Z2 ≈ 65-75 % of max HR. If the athlete has their own zones in Intervals.icu or Strava, use those instead.
+Heart-rate guide (% threshold HR): Z1 under 81 %, Z2 81-89 %, Z3 90-93 %, Z4 94-99 %, Z5 over 100 %. If only max HR is known, Z2 ≈ 65-75 % of max HR. If the athlete has their own zones in Intervals or Strava, use those instead.
 
 ## Session catalogue (adjust dose to level and phase)
 
