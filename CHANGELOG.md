@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 - 2026-12-18
+
+- Smaller package: each command now carries only the method files it reads, instead of a copy of all eight. Same behaviour, about 30% less text, back under the directory's 500 KiB limit for new plugins.
+
 ## 0.2.0 - 2026-12-17
 
 Season, race and visual reports (the planned 0.2 and 0.3, released together).
