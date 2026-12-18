@@ -5,13 +5,12 @@ description: Plans and reads FTP tests. Picks the protocol that fits the athlete
 
 # FTP test
 
-> Paths in this skill are relative to this skill's own folder
-> (the "Base directory for this skill" shown when it loads),
-> e.g. `<base>/references/coaching-principles.md`.
-> Never resolve them from the plugin root. If a file is missing,
-> look inside this skill's folder before continuing; do not skip it.
+> The method files live in the plugin's `references/` folder, two levels above
+> this skill's folder. Resolve them from this skill's "Base directory" (shown when
+> it loads): `<base>/../../references/coaching-principles.md`.
+> If a file is missing, look there before continuing; do not skip it.
 
-Read `references/coaching-principles.md`, `references/athlete-profile.md`, `references/zones-and-sessions.md` (FTP: when to re-evaluate, and FTP test protocols), `references/data-sources.md` and `references/evidence.md` (FTP testing) in this skill's folder.
+Read `../../references/coaching-principles.md`, `../../references/athlete-profile.md`, `../../references/zones-and-sessions.md` (FTP: when to re-evaluate, and FTP test protocols), `../../references/data-sources.md` and `../../references/evidence.md` (FTP testing) in the plugin's references folder.
 
 ## Pick the mode
 

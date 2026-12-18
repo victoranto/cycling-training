@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.3 - 2026-12-18
+
+- Much smaller package (23 files, about 105 KB of text, down from 99 files and 429 KB): the method files now live once in the plugin's `references/` folder and every command reads them from there, instead of each command carrying its own copies. The development evals moved out of the plugin folder. This keeps the plugin under the directory's automatic text scan. Same behaviour.
+
 ## 0.2.2 - 2026-12-18
 
 - Removed the plugin icon image: the directory's automatic review refuses text changes in plugins that contain images or fonts, because it cannot check them. No change in behaviour.

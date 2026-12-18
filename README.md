@@ -38,7 +38,7 @@ In Claude Code, each command is prefixed with the plugin name and a colon, so `/
 - A season plan frames every week, and is re-planned from today when reality moves away from it.
 - Reviews, season and race plans and full ride analyses can come as a private visual page with charts (weekly load, time in zones, power curve, durability, race elevation profile with targets).
 
-The method is backed by the studies listed in [`shared/evidence.md`](shared/evidence.md) (intensity distribution, durability, tapering, FTP validity, load monitoring, strength training and the 2026 UCI position statement on nutrition for cycling).
+The method is backed by the studies listed in [`plugins/victoranto-cycling-coach/references/evidence.md`](plugins/victoranto-cycling-coach/references/evidence.md) (intensity distribution, durability, tapering, FTP validity, load monitoring, strength training and the 2026 UCI position statement on nutrition for cycling).
 
 ## Install
 
@@ -82,11 +82,11 @@ The plugin has no servers and sends nothing to the author or to third parties. R
 
 ## Repository layout
 
-The repository has a marketplace definition, the plugin folder (one skill per command, each with a generated copy of the shared method files), the `shared/` folder with the coaching method and evidence, and two helper scripts for syncing and packaging.
+The repository has a marketplace definition, the plugin folder (one skill per command, plus a single `references/` folder with the coaching method and evidence that all skills read), the `evals/` folder, and a helper script for packaging.
 
-Edit the method in `shared/`, run the sync script, and commit both.
+Edit the method directly in `plugins/victoranto-cycling-coach/references/`.
 
-The plugin folder also has an `evals/` folder: behaviour checks (an athlete message plus what a good answer must do) for the Claude Code plugin evaluator. They are left out of the release zip.
+The `evals/` folder, outside the plugin, holds behaviour checks (an athlete message plus what a good answer must do) for the Claude Code plugin evaluator.
 
 ## Contributing
 

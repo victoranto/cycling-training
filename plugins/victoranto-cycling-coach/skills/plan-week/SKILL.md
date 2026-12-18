@@ -5,13 +5,12 @@ description: Plans the athlete's training week (or next block) around their real
 
 # Plan the week
 
-> Paths in this skill are relative to this skill's own folder
-> (the "Base directory for this skill" shown when it loads),
-> e.g. `<base>/references/coaching-principles.md`.
-> Never resolve them from the plugin root. If a file is missing,
-> look inside this skill's folder before continuing; do not skip it.
+> The method files live in the plugin's `references/` folder, two levels above
+> this skill's folder. Resolve them from this skill's "Base directory" (shown when
+> it loads): `<base>/../../references/coaching-principles.md`.
+> If a file is missing, look there before continuing; do not skip it.
 
-Read `references/coaching-principles.md`, `references/athlete-profile.md`, `references/data-sources.md`, `references/zones-and-sessions.md` and, for long rides, `references/fueling-guidelines.md`. Use `references/evidence.md` when you need to justify a choice. All of these are in this skill's folder.
+Read `../../references/coaching-principles.md`, `../../references/athlete-profile.md`, `../../references/data-sources.md`, `../../references/zones-and-sessions.md` and, for long rides, `../../references/fueling-guidelines.md`. Use `../../references/evidence.md` when you need to justify a choice. All of these are in the plugin's references folder.
 
 ## 1. Inputs
 

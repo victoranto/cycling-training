@@ -5,13 +5,12 @@ description: First-time setup and profile updates for the Cycling Training coach
 
 # Setup
 
-> Paths in this skill are relative to this skill's own folder
-> (the "Base directory for this skill" shown when it loads),
-> e.g. `<base>/references/coaching-principles.md`.
-> Never resolve them from the plugin root. If a file is missing,
-> look inside this skill's folder before continuing; do not skip it.
+> The method files live in the plugin's `references/` folder, two levels above
+> this skill's folder. Resolve them from this skill's "Base directory" (shown when
+> it loads): `<base>/../../references/coaching-principles.md`.
+> If a file is missing, look there before continuing; do not skip it.
 
-Build (or update) the athlete profile that every other Cycling Training command depends on. Read `references/coaching-principles.md`, `references/athlete-profile.md` and `references/data-sources.md` first (in this skill's folder).
+Build (or update) the athlete profile that every other Cycling Training command depends on. Read `../../references/coaching-principles.md`, `../../references/athlete-profile.md` and `../../references/data-sources.md` first (in the plugin's references folder).
 
 ## Two modes
 
@@ -85,7 +84,7 @@ If they have no races yet, plan by goals (raise FTP, endurance) until they choos
 
 ## Close
 
-1. Show the complete profile using the template in `references/athlete-profile.md` (in this skill's folder) and ask the athlete to confirm or correct it.
+1. Show the complete profile using the template in `../../references/athlete-profile.md` (in the plugin's references folder) and ask the athlete to confirm or correct it.
 2. Save it: to Claude's memory if memory is available, and give the full profile block, ready to copy, to paste into the Project instructions. Say plainly if memory is not available so they know the pasted block is what persists.
 3. Start with something useful right away: if there is an A race, offer the season plan (`/season`) first and then the first week; otherwise offer the first week (`/plan-week`). If FTP is unknown or stale, the first week includes a test (`/ftp-test` lays it out).
 
