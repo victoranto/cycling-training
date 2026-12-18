@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2 - 2026-12-18
+
+- Removed the plugin icon image: the directory's automatic review refuses text changes in plugins that contain images or fonts, because it cannot check them. No change in behaviour.
+
 ## 0.2.1 - 2026-12-18
 
 - Smaller package: each command now carries only the method files it reads, instead of a copy of all eight. Same behaviour, about 30% less text, back under the directory's 500 KiB limit for new plugins.
