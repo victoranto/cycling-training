@@ -10,8 +10,8 @@ Completed activities, streams (power, HR, cadence, speed, altitude), athlete zon
 
 Stas is an endurance-coaching connector backed by the athlete's Intervals.icu account.
 
-- **Read:** athlete summary (FTP, weight, fitness/fatigue), training history, single-workout detail, wellness (sleep, resting HR, HRV, subjective scores) and the planned calendar.
-- **Write:** planned workouts go to the Intervals.icu calendar through Stas (`create_plan_event`). From Intervals.icu they can sync to the athlete's head unit (Garmin, Wahoo) and to apps such as MyWhoosh or Zwift, depending on how the athlete has linked their accounts.
+- **Read:** athlete summary (FTP, weight, fitness and fatigue), training history, single-workout detail, wellness (sleep, resting HR, HRV, subjective scores) and the planned calendar.
+- **Write:** planned workouts go to the Intervals.icu calendar through Stas (its plan event creation tool). From Intervals.icu they can sync to the athlete's head unit (Garmin, Wahoo) and to apps such as MyWhoosh or Zwift, depending on how the athlete has linked their accounts.
 - **Always preview first.** Use the preview option (dry run on), show the athlete what will be written, and only write with it off after they say yes. Structured interval sessions need a proper workout structure, not prose only. After writing, read the calendar back to check it matches.
 - **Watts in planned workouts.** A workout written in % FTP uses the FTP stored in Intervals.icu and the trainer app. If that FTP differs from the profile's current FTP (for example right after a test), write absolute watts, or have the platform FTP updated first (by the athlete, or through the connector if it allows, after they confirm).
 - **Respect manual changes.** If a planned event was last changed by the athlete or in Intervals.icu, do not overwrite it silently; ask first.
@@ -21,7 +21,7 @@ At the time of writing there is no standalone Intervals.icu connector in Claude'
 
 ## Weight readings
 
-Weight is used for W/kg, so a bad value gives a bad W/kg.
+Weight is used for watts per kilo, so a bad value gives a bad watts per kilo.
 - Some readings are not real weigh-ins: the same round number repeated for weeks (often a platform default), a value that never changes, or a big jump that a second source does not show. Treat them as missing, and tell the athlete once.
 - Prefer, in order: weigh-ins the athlete reports, then a smart scale or wearable sync, then the weight in a platform's profile.
 - Use a recent average (about 7 days) rather than a single reading, which moves with hydration and time of day.
@@ -29,11 +29,11 @@ Weight is used for W/kg, so a bad value gives a bad W/kg.
 
 ## Garmin
 
-There is no Garmin connector in Claude's directory at the time of writing. Garmin data reaches the plugin through Strava or Intervals.icu when the athlete has those syncs enabled. Mention this in `/setup` if the athlete only uses Garmin Connect.
+There is no Garmin connector in Claude's directory at the time of writing. Garmin data reaches the plugin through Strava or Intervals.icu when the athlete has those syncs enabled. Mention this in the setup command if the athlete only uses Garmin Connect.
 
 ## Nothing connected
 
-Everything still works with data the athlete pastes or describes: duration, distance, elevation, average/normalized power, HR, RPE, intervals, and screenshots. Say which metrics are missing and how that limits the analysis.
+Everything still works with data the athlete pastes or describes: duration, distance, elevation, average or normalized power, HR, RPE, intervals, and screenshots. Say which metrics are missing and how that limits the analysis.
 
 ## When sources disagree
 
@@ -41,7 +41,7 @@ Strava and Intervals.icu can disagree (different FTP, duplicated or missing acti
 
 ## Season blocks on the calendar
 
-If the athlete wants the season plan on their calendar and the connector can create notes or date-range events, add one per block (name, dates, focus) and one per FTP test or race milestone, with the same preview-then-confirm rule. Do not write the individual workouts of future weeks: those come week by week from `/plan-week`.
+If the athlete wants the season plan on their calendar and the connector can create notes or date-range events, add one per block (name, dates, focus) and one per FTP test or race milestone, with the same preview-then-confirm rule. Do not write the individual workouts of future weeks: those come week by week from the plan-week command.
 
 ## Running without a person watching
 

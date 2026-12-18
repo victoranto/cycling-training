@@ -1,16 +1,17 @@
 ---
 name: ftp-test
-description: Plans and reads FTP tests. Picks the protocol that fits the athlete (ramp, 20-minute, 2 x 8 minutes, or an estimate from recent rides), lays out the test session with warm-up and pacing cues, checks the athlete is fresh enough to test, and after the test reads the result, checks pacing and plausibility against recent efforts, updates FTP, status and zones in the profile and sets the next test. Use for /ftp-test and whenever the athlete asks how to test FTP, says "test de FTP", "hice el test", "my ramp test gave 260", "should I retest", "new FTP", or shares a test ride.
+description: Plans and reads FTP tests. Picks the protocol that fits the athlete (ramp, 20-minute, 2 x 8 minutes, or an estimate from recent rides), lays out the test session with warm-up and pacing cues, checks the athlete is fresh enough to test, and after the test reads the result, checks pacing and plausibility against recent efforts, updates FTP, status and zones in the profile and sets the next test. Use for the ftp-test command and whenever the athlete asks how to test FTP, says "test de FTP", "hice el test", "my ramp test gave 260", "should I retest", "new FTP", or shares a test ride.
 ---
 
 # FTP test
 
-> The method files live in the plugin's `references/` folder, two levels above
-> this skill's folder. Resolve them from this skill's "Base directory" (shown when
-> it loads): `<base>/../../references/coaching-principles.md`.
-> If a file is missing, look there before continuing; do not skip it.
+> The method notes are markdown files in the references folder of this plugin,
+> two folders above this skill's base directory (the folder shown when this skill
+> loads). Their names are athlete-profile, coaching-principles, commands,
+> data-sources, evidence, fueling-guidelines, visual-reports and zones-and-sessions.
+> If a note is missing, look in that folder before continuing; do not skip it.
 
-Read `../../references/coaching-principles.md`, `../../references/athlete-profile.md`, `../../references/zones-and-sessions.md` (FTP: when to re-evaluate, and FTP test protocols), `../../references/data-sources.md` and `../../references/evidence.md` (FTP testing) in the plugin's references folder.
+Read coaching-principles, athlete-profile, zones-and-sessions (FTP: when to re-evaluate, and FTP test protocols), data-sources and evidence (FTP testing) in the plugin's references folder.
 
 ## Pick the mode
 
@@ -23,7 +24,7 @@ Read `../../references/coaching-principles.md`, `../../references/athlete-profil
 2. **Pick the protocol** from the protocol table: indoor trainer, outdoor road or climb, the athlete's experience with pacing, and the protocol used last time (the same protocol keeps tests comparable). If a formal test is not possible, offer the estimate from recent rides.
 3. **Lay out the session:** warm-up, the test itself, cool-down, as a table with watts. For self-paced efforts give a starting target (about 100-105 % of the current FTP for 20 minutes, about 105-110 % for 8 minutes) and the cue to build in the second half if it feels sustainable. Indoors remind them to turn ERG off for self-paced efforts, calibrate or zero-offset the power meter, and have a fan.
 4. **The day before and the day:** easy or rest the day before, normal meal 2-4 h before, a carbohydrate snack if needed, no long fasting.
-5. Offer to place it in the week (`/plan-week`) or on the calendar (preview first, data sources notes).
+5. Offer to place it in the week (the plan-week command) or on the calendar (preview first, data sources notes).
 
 ## Read a result
 

@@ -28,12 +28,12 @@ The method in this plugin rests on established training principles plus the stud
    In untrained adults, both high-volume easy training and lower-volume intense training improved durability over 10 weeks; changes in VO2max and in durability were largely unrelated.
 
 8. **Nikolaidis, Veniamakis, Rosemann & Knechtle (2018).** Nutrition in ultra-endurance: state of the art. *Nutrients*, 10(12), 1995. DOI 10.3390/nu10121995
-   Ultra events produce large energy deficits, larger in long cycling events than in running. Carbohydrate intakes around 90 g/h with glucose-fructose mixes are reported; the authors warn against drinking to fully replace sweat losses because of hyponatremia risk and recommend sodium in fluids.
+   Ultra events produce large energy deficits, larger in long cycling events than in running. Carbohydrate intakes around 90 grams per hour with glucose-fructose mixes are reported; the authors warn against drinking to fully replace sweat losses because of hyponatremia risk and recommend sodium in fluids.
 
 ## Fueling
 
 9. **Burke et al. (2026).** UCI Sports Nutrition Project: position statement on nutrition for cycling. *International Journal of Sport Nutrition and Exercise Metabolism* (ahead of print). DOI 10.1123/ijsnem.2026-0135
-   On-bike carbohydrate scaled to duration (roughly 30-60 g/h for 1-2.5 h and around 90 g/h beyond 2.5 h, using glucose-fructose products above 60 g/h), fluid plans to keep losses under ~2 % of body mass, gut training before events, and targeted recovery between races or stages.
+   On-bike carbohydrate scaled to duration (roughly 30-60 grams per hour for 1-2.5 h and around 90 grams per hour beyond 2.5 h, using glucose-fructose products above 60 grams per hour), fluid plans to keep losses under ~2 % of body mass, gut training before events, and targeted recovery between races or stages.
 
 ## Tapering
 

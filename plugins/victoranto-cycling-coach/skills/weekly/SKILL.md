@@ -1,16 +1,17 @@
 ---
 name: weekly
-description: Weekly check-in for the Cycling Training coach - last week planned against done, recovery signals, load trend, where the athlete stands in their season plan and against their yearly distance goal, and next week's plan ready to confirm. Designed to run by hand or as a scheduled task (for example Sunday evening); when it runs unattended it never writes to the calendar or the profile and leaves every change as a question. Use for /weekly and whenever the athlete asks for a weekly check-in, "resumen semanal", "cómo fue la semana y qué toca la próxima", "weekly recap", or wants to schedule one.
+description: Weekly check-in for the Cycling Training coach - last week planned against done, recovery signals, load trend, where the athlete stands in their season plan and against their yearly distance goal, and next week's plan ready to confirm. Designed to run by hand or as a scheduled task (for example Sunday evening); when it runs unattended it never writes to the calendar or the profile and leaves every change as a question. Use for the weekly command and whenever the athlete asks for a weekly check-in, "resumen semanal", "cómo fue la semana y qué toca la próxima", "weekly recap", or wants to schedule one.
 ---
 
 # Weekly check-in
 
-> The method files live in the plugin's `references/` folder, two levels above
-> this skill's folder. Resolve them from this skill's "Base directory" (shown when
-> it loads): `<base>/../../references/coaching-principles.md`.
-> If a file is missing, look there before continuing; do not skip it.
+> The method notes are markdown files in the references folder of this plugin,
+> two folders above this skill's base directory (the folder shown when this skill
+> loads). Their names are athlete-profile, coaching-principles, commands,
+> data-sources, evidence, fueling-guidelines, visual-reports and zones-and-sessions.
+> If a note is missing, look in that folder before continuing; do not skip it.
 
-Read `../../references/coaching-principles.md`, `../../references/athlete-profile.md` (profile and season plan), `../../references/data-sources.md`, `../../references/zones-and-sessions.md` and `../../references/visual-reports.md` (in the plugin's references folder).
+Read coaching-principles, athlete-profile (profile and season plan), data-sources, zones-and-sessions and visual-reports (in the plugin's references folder).
 
 ## Attended or unattended
 
@@ -28,13 +29,13 @@ If data is missing, say what and work with the rest. Never assume a missing day 
 
 ## 2. Where the season stands
 
-If there is a season plan: block and week number, whether last week matched what the block asked for, and whether the plan still holds. If the athlete has drifted for more than a week or two, recommend `/season` to re-plan; do not rewrite the season here. If there is no season plan and there is an A race, suggest `/season` in one line.
+If there is a season plan: block and week number, whether last week matched what the block asked for, and whether the plan still holds. If the athlete has drifted for more than a week or two, recommend the season command to re-plan; do not rewrite the season here. If there is no season plan and there is an A race, suggest the season command in one line.
 
 ## 3. Next week
 
-- Build next week with the same decisions as `/plan-week`, inside the season block: kind of week (base, build, specific, deload, taper, race), deload check, one or two key sessions plus the long ride, load about 5-10 % up on a loading week, other activities placed by the zones and sessions notes, and Z2 cut before the key session when time is short. Show a day-by-day table with watts, HR and RPE, key session detail, and expected load against last week.
+- Build next week with the same decisions as the plan-week command, inside the season block: kind of week (base, build, specific, deload, taper, race), deload check, one or two key sessions plus the long ride, load about 5-10 % up on a loading week, other activities placed by the zones and sessions notes, and Z2 cut before the key session when time is short. Show a day-by-day table with watts, HR and RPE, key session detail, and expected load against last week.
 - Availability: use the profile's weekly pattern and anything the athlete said; if next week is unusual and you do not know, plan the usual pattern and say so.
-- Upcoming race within about 2 weeks: flag `/race` and `/fueling`. FTP test due: place it, following the `/ftp-test` rules.
+- Upcoming race within about 2 weeks: flag the race command and the fueling command. FTP test due: place it, following the ftp-test command rules.
 - Attended: offer to write the week to Intervals.icu (preview, write after a yes, read back). Unattended: say it is ready to write once the athlete confirms.
 
 ## 4. Output

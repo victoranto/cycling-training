@@ -4,9 +4,9 @@ Some answers read better as a page with charts than as tables in a chat: a month
 
 ## When
 
-- If the profile says "Reports: visual pages when possible", build the page for `/review`, `/season`, `/race`, `/weekly` and the full `/analyze` report, and still give the short verdict in the chat.
+- If the profile says "Reports: visual pages when possible", build the page for the review command, the season command, the race command, the weekly command and the full the analyze command report, and still give the short verdict in the chat.
 - Otherwise, offer the page in one line at the end and build it only if the athlete says yes.
-- Never for `/today` (it is read before getting on the bike) or for a summary-mode `/analyze`.
+- Never for the today command (it is read before getting on the bike) or for a summary-mode the analyze command.
 - If the client cannot show a page (no artifacts or page tool, no way to write a file the athlete can open), say so once and stay with tables.
 
 ## How
@@ -22,11 +22,11 @@ Some answers read better as a page with charts than as tables in a chat: a month
 
 | Command | Charts |
 |---|---|
-| `/review` | Weekly hours and load as bars, this period against the previous one; fitness, fatigue and form lines if the data has them; time in zones per week as stacked bars; power curve (5 s to 60 min) against the previous period; durability on long rides (power and HR in the final hour against the first hours); yearly distance progress against the line needed, if the profile has a goal |
-| `/analyze` | Power and HR over time with zone bands; time in zones; first half against second half (power, HR, decoupling); fueling timeline with what was taken and when, if reported |
-| `/season` | Timeline of the blocks from today to the A race with deloads, FTP tests and B or C races marked; planned weekly hours by week, with the weeks already done shown as actual hours |
-| `/race` | Route elevation profile split into sections with the target power or HR and the fueling and resupply points; race-week day by day; race-morning timeline |
-| `/weekly` | Last week planned against done, day by day; load trend for the last 6-8 weeks; next week's sessions |
+| the review command | Weekly hours and load as bars, this period against the previous one; fitness, fatigue and form lines if the data has them; time in zones per week as stacked bars; power curve (5 s to 60 min) against the previous period; durability on long rides (power and HR in the final hour against the first hours); yearly distance progress against the line needed, if the profile has a goal |
+| the analyze command | Power and HR over time with zone bands; time in zones; first half against second half (power, HR, decoupling); fueling timeline with what was taken and when, if reported |
+| the season command | Timeline of the blocks from today to the A race with deloads, FTP tests and B or C races marked; planned weekly hours by week, with the weeks already done shown as actual hours |
+| the race command | Route elevation profile split into sections with the target power or HR and the fueling and resupply points; race-week day by day; race-morning timeline |
+| the weekly command | Last week planned against done, day by day; load trend for the last 6-8 weeks; next week's sessions |
 
 ## Rules
 

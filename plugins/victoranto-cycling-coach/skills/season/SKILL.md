@@ -1,16 +1,17 @@
 ---
 name: season
-description: Builds, checks or updates the athlete's season plan from today to their A race - training blocks with dates and focus, weekly hours, deloads, FTP tests, B and C races with their mini-tapers, long-ride and gut-training progression - saves it next to the profile so every weekly plan follows it, and re-plans when races, time off or real training move it. Use for /season and whenever the athlete asks for a season plan, a macrocycle, a plan to their race, "plan de temporada", "cómo llego a la carrera", "planifica hasta mayo", "where should I be by now", adds or changes an A race, or the plan has drifted.
+description: Builds, checks or updates the athlete's season plan from today to their A race - training blocks with dates and focus, weekly hours, deloads, FTP tests, B and C races with their mini-tapers, long-ride and gut-training progression - saves it next to the profile so every weekly plan follows it, and re-plans when races, time off or real training move it. Use for the season command and whenever the athlete asks for a season plan, a macrocycle, a plan to their race, "plan de temporada", "cómo llego a la carrera", "planifica hasta mayo", "where should I be by now", adds or changes an A race, or the plan has drifted.
 ---
 
 # Season plan
 
-> The method files live in the plugin's `references/` folder, two levels above
-> this skill's folder. Resolve them from this skill's "Base directory" (shown when
-> it loads): `<base>/../../references/coaching-principles.md`.
-> If a file is missing, look there before continuing; do not skip it.
+> The method notes are markdown files in the references folder of this plugin,
+> two folders above this skill's base directory (the folder shown when this skill
+> loads). Their names are athlete-profile, coaching-principles, commands,
+> data-sources, evidence, fueling-guidelines, visual-reports and zones-and-sessions.
+> If a note is missing, look in that folder before continuing; do not skip it.
 
-Read `../../references/coaching-principles.md`, `../../references/athlete-profile.md` (including the Season plan section), `../../references/zones-and-sessions.md`, `../../references/data-sources.md` and `../../references/visual-reports.md`. Use `../../references/evidence.md` to justify tapers, deloads and intensity distribution. All are in the plugin's references folder.
+Read coaching-principles, athlete-profile (including the Season plan section), zones-and-sessions, data-sources and visual-reports. Use evidence to justify tapers, deloads and intensity distribution. All are in the plugin's references folder.
 
 ## Pick the mode
 
@@ -20,7 +21,7 @@ Read `../../references/coaching-principles.md`, `../../references/athlete-profil
 
 ## 1. Inputs
 
-- **Profile.** If missing, offer `/setup`. The A race (date, distance, elevation, surface, format, goal) is required to build; without one, offer a plan by goal (base and FTP blocks of 8-12 weeks) and say it will be rebuilt when a race is chosen.
+- **Profile.** If missing, offer the setup command. The A race (date, distance, elevation, surface, format, goal) is required to build; without one, offer a plan by goal (base and FTP blocks of 8-12 weeks) and say it will be rebuilt when a race is chosen.
 - **History.** About 8-12 weeks: weekly hours and load, longest rides, current fitness (CTL or equivalent), last deload, FTP and its status. If nothing is connected, ask in one message for the typical week and the longest recent ride.
 - **Constraints.** Availability, indoor season, other sports, current or planned time off, B and C races.
 
@@ -30,7 +31,7 @@ Read `../../references/coaching-principles.md`, `../../references/athlete-profil
 2. **Phases, from the end:** race week, taper (about 8-14 days for an A race), specific phase (about 4-8 weeks, the work that looks like the race), build, base. Base takes whatever is left. With little time, shorten base first, never the taper.
 3. **Short runway:**
    - Under about 8 weeks: no full base. Keep the athlete's current base, go to build and specific work, and say plainly what cannot be built in that time.
-   - Under about 4 weeks: there is no season plan to build. Say so, and plan the remaining weeks with `/plan-week` and the race with `/race`.
+   - Under about 4 weeks: there is no season plan to build. Say so, and plan the remaining weeks with the plan-week command and the race with the race command.
 4. **Blocks of 3:1 or 2:1** (loading and deload weeks), as in the zones and sessions notes. Make a deload the week before an FTP test where possible.
 5. **Weekly hours:** start from what the athlete has really done lately, not from the plan they wish they had. Progress about 5-10 % per loading week inside the availability in the profile; the peak sits in the specific phase.
 6. **Key sessions per phase:** base mostly Z2 with one quality session; build up to two quality sessions; specific phase looks like the race (duration, terrain, surface, self-sufficiency, fueling). Follow the intensity distribution notes.
@@ -45,7 +46,7 @@ Reply in the profile's language and units.
 
 1. One line: weeks to the A race and the shape of the plan (for example "22 weeks: 8 base, 8 build, 4 specific, taper").
 2. Block table: block, dates, weeks, focus, hours per week, key sessions, deload week, milestones.
-3. This week and next: which block they are in and what that means for `/plan-week`.
+3. This week and next: which block they are in and what that means for the plan-week command.
 4. Two or three risks or assumptions (for example "assumes 9 h per week from February; if not, the specific phase gets shorter").
 5. The visual page following the visual reports notes (timeline and weekly hours), or the one-line offer.
 
@@ -54,7 +55,7 @@ Reply in the profile's language and units.
 1. Show the season plan block as it will be saved (format in the athlete profile notes) and ask the athlete to confirm or correct it.
 2. Save it to memory if available, and give the block ready to paste into the Project instructions, next to the profile.
 3. **Calendar (optional):** if Stas is connected, offer to add the blocks and milestones as notes or date-range events, following the data sources notes (preview, write only after a yes, read back). Never write workouts for future weeks here.
-4. Offer `/plan-week` for the current week.
+4. Offer the plan-week command for the current week.
 
 ## Rules
 

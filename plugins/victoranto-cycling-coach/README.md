@@ -4,7 +4,7 @@ A personal cycling coach for road, gravel and ultra-distance riders.
 
 ## Use it
 
-Not sure what to do? Ask `/guide`. Start with `/setup` inside a Claude Project to build your athlete profile and races, then `/season` to plan the road to your A race. Use `/plan-week` to plan your week, `/today` before training, `/analyze` after a ride, `/ftp-test` to test and update your FTP, `/race` for race week and pacing, `/weekly` for a weekly check-in (it can run on a schedule), `/time-off` when you go off the bike (travel, break, injury) and when you are back, `/fueling` before a long ride or race, and `/review` at the end of the month. Longer reports can come as a private visual page with charts. You can also talk to it in plain language and it picks the right command.
+Not sure what to do? Ask the guide command. Start with the setup command inside a Claude Project to build your athlete profile and races, then the season command to plan the road to your A race. Use the plan-week command to plan your week, the today command before training, the analyze command after a ride, the ftp-test command to test and update your FTP, the race command for race week and pacing, the weekly command for a weekly check-in (it can run on a schedule), the time-off command when you go off the bike (travel, break, injury) and when you are back, the fueling command before a long ride or race, and the review command at the end of the month. Longer reports can come as a private visual page with charts. You can also talk to it in plain language and it picks the right command.
 
 ## Data
 

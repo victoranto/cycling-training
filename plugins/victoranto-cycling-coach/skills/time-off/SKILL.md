@@ -1,18 +1,19 @@
 ---
 name: time-off
-description: Registers, changes or closes a period off the bike (travel, season break, no bike available, injury or illness) in the athlete profile, then plans around it and plans the return to the bike. Use for /time-off and whenever the athlete says they will be or are off the bike, "me voy de viaje", "no tengo bici", "parón", "estoy lesionado", "me he lesionado", "I'm injured", "I'm traveling for 3 weeks", "vuelvo a la bici el lunes", "ya he vuelto", "ya terminé el parón", "ya me recuperé", "me dieron el alta", "I'm recovered", "I'm back", or changes the dates of a break.
+description: Registers, changes or closes a period off the bike (travel, season break, no bike available, injury or illness) in the athlete profile, then plans around it and plans the return to the bike. Use for the time-off command and whenever the athlete says they will be or are off the bike, "me voy de viaje", "no tengo bici", "parón", "estoy lesionado", "me he lesionado", "I'm injured", "I'm traveling for 3 weeks", "vuelvo a la bici el lunes", "ya he vuelto", "ya terminé el parón", "ya me recuperé", "me dieron el alta", "I'm recovered", "I'm back", or changes the dates of a break.
 ---
 
 # Time off the bike
 
-> The method files live in the plugin's `references/` folder, two levels above
-> this skill's folder. Resolve them from this skill's "Base directory" (shown when
-> it loads): `<base>/../../references/coaching-principles.md`.
-> If a file is missing, look there before continuing; do not skip it.
+> The method notes are markdown files in the references folder of this plugin,
+> two folders above this skill's base directory (the folder shown when this skill
+> loads). Their names are athlete-profile, coaching-principles, commands,
+> data-sources, evidence, fueling-guidelines, visual-reports and zones-and-sessions.
+> If a note is missing, look in that folder before continuing; do not skip it.
 
-Manage the temporary "off the bike" status of the athlete profile. This command only handles the status and the transitions; the training rules (what to do meanwhile and how to come back) live in `../../references/zones-and-sessions.md` (Off the bike and coming back) and are applied by `/plan-week` and `/today`.
+Manage the temporary "off the bike" status of the athlete profile. This command only handles the status and the transitions; the training rules (what to do meanwhile and how to come back) live in zones-and-sessions (Off the bike and coming back) and are applied by the plan-week command and the today command.
 
-Read `../../references/athlete-profile.md`, `../../references/zones-and-sessions.md` and `../../references/coaching-principles.md` (in the plugin's references folder). Load the profile first; if it does not exist, offer `/setup`.
+Read athlete-profile, zones-and-sessions and coaching-principles (in the plugin's references folder). Load the profile first; if it does not exist, offer the setup command.
 
 ## Pick the mode
 
@@ -48,16 +49,16 @@ The reason is optional. Never ask for medical details, never name or assess a di
    - a B or C race in or right after the period (ask whether they still do it; do not decide for them);
    - an FTP test that was planned (it moves to after the return);
    - the A race, only if the break clearly threatens the plan, with one honest sentence;
-   - the season plan, if one exists: which block the break falls in, and an offer to update it with `/season` (ask first).
-4. **Ask before planning:** "Do you want me to plan the week with this now?" Run `/plan-week` only on a yes. Do not plan unasked.
+   - the season plan, if one exists: which block the break falls in, and an offer to update it with the season command (ask first).
+4. **Ask before planning:** "Do you want me to plan the week with this now?" Run the plan-week command only on a yes. Do not plan unasked.
 
 ## Coming back
 
 1. Confirm the return date, and for an injury ask whether the professional has cleared them to ride. If not cleared, keep the period open and move the check-in date.
-2. Remove the `Current status` lines from the profile and save it.
+2. Remove the Current status lines from the profile and save it.
 3. If the break lasted more than about 2-3 weeks, or the FTP is old, mark the FTP **provisional** and note the next test (after 2-3 easy rides, never the first ride back).
-4. If a season plan exists and the break moved it, offer `/season` to re-plan from the return date.
-5. Say the return rules in a few lines (easy Z1-Z2, shorter than before, quality returns when easy rides feel normal) and offer `/plan-week` for the first week back. Ask before planning, as above.
+4. If a season plan exists and the break moved it, offer the season command to re-plan from the return date.
+5. Say the return rules in a few lines (easy Z1-Z2, shorter than before, quality returns when easy rides feel normal) and offer the plan-week command for the first week back. Ask before planning, as above.
 
 ## Output
 

@@ -1,16 +1,17 @@
 ---
 name: fueling
-description: Builds a fueling and hydration plan for a specific long ride, sportive, race or multi-day ultra - carbohydrate per hour, bottles and mix, sodium, what to carry, where to resupply, pre-ride meal and recovery, plus gut training before key races. Use for /fueling and whenever the athlete asks what to eat or drink on a ride or race, how many gels or bottles to take, how to plan food for a gravel race or self-supported ultra, "avituallamiento", "qué como en la salida", "nutrition plan for the race". Also use whenever a cyclist asks for a diet, calories, macros or a weight-loss plan ("quiero bajar 5 kg", "give me a diet"), to apply the coach's nutrition scope before answering.
+description: Builds a fueling and hydration plan for a specific long ride, sportive, race or multi-day ultra - carbohydrate per hour, bottles and mix, sodium, what to carry, where to resupply, pre-ride meal and recovery, plus gut training before key races. Use for the fueling command and whenever the athlete asks what to eat or drink on a ride or race, how many gels or bottles to take, how to plan food for a gravel race or self-supported ultra, "avituallamiento", "qué como en la salida", "nutrition plan for the race". Also use whenever a cyclist asks for a diet, calories, macros or a weight-loss plan ("quiero bajar 5 kg", "give me a diet"), to apply the coach's nutrition scope before answering.
 ---
 
 # Fueling plan
 
-> The method files live in the plugin's `references/` folder, two levels above
-> this skill's folder. Resolve them from this skill's "Base directory" (shown when
-> it loads): `<base>/../../references/coaching-principles.md`.
-> If a file is missing, look there before continuing; do not skip it.
+> The method notes are markdown files in the references folder of this plugin,
+> two folders above this skill's base directory (the folder shown when this skill
+> loads). Their names are athlete-profile, coaching-principles, commands,
+> data-sources, evidence, fueling-guidelines, visual-reports and zones-and-sessions.
+> If a note is missing, look in that folder before continuing; do not skip it.
 
-Read `../../references/coaching-principles.md`, `../../references/athlete-profile.md` and `../../references/fueling-guidelines.md` (in the plugin's references folder). Scope is fueling for training and racing. This command does not create daily diets or weight-loss plans, but if the athlete already has a nutrition setup (Project instructions, memory, a dietitian's plan), build the fueling plan so it fits with it.
+Read coaching-principles, athlete-profile and fueling-guidelines (in the plugin's references folder). Scope is fueling for training and racing. This command does not create daily diets or weight-loss plans, but if the athlete already has a nutrition setup (Project instructions, memory, a dietitian's plan), build the fueling plan so it fits with it.
 
 ## 0. Diet or weight-loss requests
 
@@ -23,7 +24,7 @@ If the athlete asks for a diet, a calorie target, macros or a weight-loss plan, 
 
 Use what you already have and ask once, in one message, for what is missing:
 
-- **The ride or race:** a race from the profile, a planned session, or a route/GPX the athlete shares. From it: distance, elevation, expected duration (estimate from the athlete's recent speed on similar terrain if not given, and say it is an estimate), intensity, surface.
+- **The ride or race:** a race from the profile, a planned session, or a route and GPX the athlete shares. From it: distance, elevation, expected duration (estimate from the athlete's recent speed on similar terrain if not given, and say it is an estimate), intensity, surface.
 - **Conditions:** expected temperature. If the date is close and web search is available, check the forecast.
 - **Logistics:** how many bottles and their size, where water or food is available (fountains, shops, feed zones, opening hours for long or night riding), whether it is self-supported.
 - **The athlete:** what sits well and what does not, products they already use (gels, drink mix, bars, real food), body weight for per-kg figures, and whether they have trained high intakes before.
@@ -32,9 +33,9 @@ Use what you already have and ask once, in one message, for what is missing:
 
 Reply in the profile's language and units.
 
-1. **Target per hour:** carbohydrate (g/h), fluid (ml/h) and sodium, with one line of reasoning (duration, intensity, heat).
+1. **Target per hour:** carbohydrate (grams per hour), fluid (millilitres per hour) and sodium, with one line of reasoning (duration, intensity, heat).
 2. **Plan by sections:** split the route or the duration into blocks (by hour, or by segment for routes), saying what to take in each, adjusted to terrain (eat before long climbs, not during them; fuel early, from the first hour).
-3. **Bottles:** what goes in each and in what proportion (for > 60 g/h a glucose/maltodextrin:fructose mix around 2:1), where to refill.
+3. **Bottles:** what goes in each and in what proportion (for over 60 grams per hour a glucose and maltodextrin:fructose mix around 2:1), where to refill.
 4. **Packing list:** how many gels, bars, sandwiches, bottles, electrolyte tabs; plus spares.
 5. **Before and after:** pre-ride meal and timing; snack if needed; what to take afterwards, especially if another hard day or stage follows.
 6. **For multi-day and self-supported events:** resupply points and distances between them, what must be carried between them, night sections, end-of-day recovery meal and breakfast, caffeine timing that does not ruin sleep.
@@ -42,4 +43,4 @@ Reply in the profile's language and units.
 
 Add the warnings that apply: heat, very long gaps without water, over-drinking risk in ultras, an intake the athlete has never practised.
 
-Keep it practical enough to print and pack from. For a race, say in one line that `/race` covers pacing, race week and kit, and that its plan by section uses these targets.
+Keep it practical enough to print and pack from. For a race, say in one line that the race command covers pacing, race week and kit, and that its plan by section uses these targets.

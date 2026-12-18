@@ -1,16 +1,17 @@
 ---
 name: setup
-description: First-time setup and profile updates for the Cycling Training coach. Checks connected data sources (Strava, Stas/Intervals.icu, Garmin), then builds the athlete profile step by step - language, units, FTP, races with A/B/C priority, availability, equipment, other sports, preferences - and saves it. Use when the athlete runs /setup, says "configurar", "set up my coach", "update my profile / actualizar ficha", reports a new FTP, weight, race, schedule, or when any other Cycling Training command finds no profile.
+description: First-time setup and profile updates for the Cycling Training coach. Checks connected data sources (Strava, Stas and Intervals.icu, Garmin), then builds the athlete profile step by step - language, units, FTP, races with A, B or C priority, availability, equipment, other sports, preferences - and saves it. Use when the athlete runs the setup command, says "configurar", "set up my coach", "update my profile, actualizar ficha", reports a new FTP, weight, race, schedule, or when any other Cycling Training command finds no profile.
 ---
 
 # Setup
 
-> The method files live in the plugin's `references/` folder, two levels above
-> this skill's folder. Resolve them from this skill's "Base directory" (shown when
-> it loads): `<base>/../../references/coaching-principles.md`.
-> If a file is missing, look there before continuing; do not skip it.
+> The method notes are markdown files in the references folder of this plugin,
+> two folders above this skill's base directory (the folder shown when this skill
+> loads). Their names are athlete-profile, coaching-principles, commands,
+> data-sources, evidence, fueling-guidelines, visual-reports and zones-and-sessions.
+> If a note is missing, look in that folder before continuing; do not skip it.
 
-Build (or update) the athlete profile that every other Cycling Training command depends on. Read `../../references/coaching-principles.md`, `../../references/athlete-profile.md` and `../../references/data-sources.md` first (in the plugin's references folder).
+Build (or update) the athlete profile that every other Cycling Training command depends on. Read coaching-principles, athlete-profile and data-sources first (in the plugin's references folder).
 
 ## Two modes
 
@@ -20,7 +21,7 @@ Build (or update) the athlete profile that every other Cycling Training command 
 
 ## Before the questions
 
-1. **Project check.** If the chat is not inside a Claude Project, recommend creating one first (for example "Cycling Training"), because the profile, history and chats then stay together. Tell them how: create a Project in Claude, open a new chat inside it and run `/setup` again. If they prefer to continue here, continue.
+1. **Project check.** If the chat is not inside a Claude Project, recommend creating one first (for example "Cycling Training"), because the profile, history and chats then stay together. Tell them how: create a Project in Claude, open a new chat inside it and run the setup command again. If they prefer to continue here, continue.
 2. **Connections (step 0).** Check which data sources are available in this chat: Strava, Stas (Intervals.icu). Tell the athlete in one short table what is connected, what each one is for, and what is missing:
    - Strava: reads completed rides.
    - Stas: reads training load, wellness and the Intervals.icu calendar, and writes planned workouts to Intervals.icu.
@@ -35,11 +36,11 @@ Ask everything at the start, in short blocks, one block per message, waiting for
 **Block 1 - Language and athlete**
 - Which language should the coach use? (from now on, reply in it)
 - Units: metric or imperial?
-- Age, current weight (used only for W/kg).
+- Age, current weight (used only for watts per kilo).
 - Years riding and longest event or ride done.
 
 **Block 2 - Performance**
-- Current FTP, and how and when it was measured: recent 20' test / ramp / app estimate / don't know.
+- Current FTP, and how and when it was measured: recent 20-minute test, ramp, app estimate or don't know.
 - Max HR or threshold HR, if known.
 - Own zones configured in Intervals.icu or Strava, or use the default Coggan zones?
 If FTP is unknown, an app estimate or older than ~8 weeks, mark it **provisional** in the profile and note that the first planned week will include a test.
@@ -54,12 +55,12 @@ Then ask how many races are planned and, for each one:
 1. Name and date
 2. Distance and elevation gain
 3. Surface: road, gravel or mixed
-4. Format: sportive, race, self-supported ultra, stages/multi-day, and any time limit
+4. Format: sportive, race, self-supported ultra, stages or multi-day, and any time limit
 5. Goal: finish, a target time, a position
-6. Priority A/B/C (offer to propose one if unsure)
+6. Priority A, B or C (offer to propose one if unsure)
 7. Optional: link or GPX of the route
 
-Then ask, as optional: do they want a yearly distance goal (for example 5,000 km this year)? If yes, ask which riding counts (road, gravel, indoor/virtual) and, if Strava is connected, show the distance done so far this year. Make clear it is for motivation and will not push junk kilometres into the plan.
+Then ask, as optional: do they want a yearly distance goal (for example 5,000 km this year)? If yes, ask which riding counts (road, gravel, indoor or virtual) and, if Strava is connected, show the distance done so far this year. Make clear it is for motivation and will not push junk kilometres into the plan.
 
 If they have no races yet, plan by goals (raise FTP, endurance) until they choose one. Propose priorities if theirs look unbalanced (for example three A races) and explain why in one sentence.
 
@@ -73,19 +74,19 @@ If they have no races yet, plan by goals (raise FTP, endurance) until they choos
 - What else they do: gym, swimming, running, hiking, other.
 - How often and on which days.
 - Should the coach program those sessions, or only fit them around the bike?
-- Any time off the bike coming up (travel, season break, no bike, injury)? If so, tell them to use `/time-off` now or whenever it happens; do not collect it here.
+- Any time off the bike coming up (travel, season break, no bike, injury)? If so, tell them to use the time-off command now or whenever it happens; do not collect it here.
 
 **Block 6 - Preferences**
 - Coach tone: gentle, direct, very demanding.
 - Write planned sessions to Intervals.icu via Stas? (only offer if Stas is connected; every write is still previewed and confirmed)
 - Reports: visual pages with charts when possible, or text only?
-- Weekly check-in: would they like one each week (for example Sunday evening), and should it run on a schedule? Explain that a scheduled check-in only reports and proposes; it never changes the calendar on its own. Set it up with `/weekly` after setup.
+- Weekly check-in: would they like one each week (for example Sunday evening), and should it run on a schedule? Explain that a scheduled check-in only reports and proposes; it never changes the calendar on its own. Set it up with the weekly command after setup.
 - Injuries, pain or limitations to keep in mind.
 
 ## Close
 
-1. Show the complete profile using the template in `../../references/athlete-profile.md` (in the plugin's references folder) and ask the athlete to confirm or correct it.
+1. Show the complete profile using the template in athlete-profile (in the plugin's references folder) and ask the athlete to confirm or correct it.
 2. Save it: to Claude's memory if memory is available, and give the full profile block, ready to copy, to paste into the Project instructions. Say plainly if memory is not available so they know the pasted block is what persists.
-3. Start with something useful right away: if there is an A race, offer the season plan (`/season`) first and then the first week; otherwise offer the first week (`/plan-week`). If FTP is unknown or stale, the first week includes a test (`/ftp-test` lays it out).
+3. Start with something useful right away: if there is an A race, offer the season plan (the season command) first and then the first week; otherwise offer the first week (the plan-week command). If FTP is unknown or stale, the first week includes a test (the ftp-test command lays it out).
 
-Never put the athlete's data anywhere public, and never ask for passwords, account numbers or ID documents.
+Never put the athlete's data anywhere public, and never ask for logins, account numbers or ID documents.
